@@ -1,0 +1,116 @@
+/* <=== hprelatimm ===> */
+.hprelatimm .mmlist{
+    margin-bottom: 15px;
+}
+.hprelatimm .mmgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+.hprelatimm .mmgrip > div{
+    padding: 0 15px;
+    width: 33.333%;
+    margin-bottom: 30px;
+}
+.itrelatimm{
+    height: 100%;
+    background-color: #fff;
+    box-shadow: 0 2px 10px 0 rgba(0, 0, 0, 0.06);
+    position: relative;
+    padding: 65px 25px;
+}
+.itrelatimm .mmlinks{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+.itrelatimm .mmlinks a{
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+.itrelatimm .dstitle{
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    height: 50px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+.itrelatimm .dstitle, .itrelatimm .dstitle h3{
+    font-size: 18px;
+    line-height: 25px;
+    font-weight: 600;
+}
+.itrelatimm .dsconts{
+    font-size: 15px;
+    line-height: 23px;
+    height: 69px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+/* <=== hprelatimm ===> */
+
+/* <=== vdowload ===> */
+.vdowload{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+.vdowload a{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    font-size: 14px;
+    line-height: 25px;
+    padding: 10px 40px;
+    background-color: #d6382d;
+    color: #fff;
+    border-radius: 25px;
+    font-weight: 500;
+}
+.vdowload a:hover{
+    background-color: #241f20;
+}
+.vdowload a i{
+    margin-right: 12px;
+}
+/* <=== vdowload ===> */
+
+.slorther .slick-list{
+    padding: 5px 0 10px;
+}
+@media all and (max-width: 1200px){
+
+}
+@media all and (max-width: 991px){
+    /* <=== hprelatimm ===> */
+    .hprelatimm .mmgrip > div{
+        width: 50%;
+    }
+    .itrelatimm{
+        padding: 65px 15px 40px 28px;
+    }
+    .itrelatimm .dsconts{
+        font-size: 14px;
+        line-height: 22px;
+        height: 66px;
+        letter-spacing: -0.3px;
+    }
+    /* <=== hprelatimm ===> */
+}
+@media all and (max-width: 767px){
+        /* <=== hprelatimm ===> */
+        .hprelatimm .mmgrip > div{
+            width: 100%;
+        }
+        /* <=== hprelatimm ===> */
+}

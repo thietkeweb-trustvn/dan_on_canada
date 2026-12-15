@@ -1,0 +1,510 @@
+/* <=== hplocatimm ===> */
+.hplocatimm{
+    padding: 35px 0 55px;
+}
+.tplocatima{
+    margin-bottom: 35px;
+}
+.tplocatima .madecss{
+    margin-bottom: 25px;
+    font-size: 16px;
+    line-height: 26px;
+    color: #7a7a7a;
+}
+.tplocatima .frmgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -5px;
+}
+.tplocatima .frmgrip > div{
+    padding: 0 5px;
+}
+.tplocatima .frmgrip .mcol{
+    width: calc((100% - 430px) / 3);
+}
+.tplocatima .frmgrip .hcol{
+    width: 280px;
+}
+.tplocatima .frmgrip .bcol{
+    width: 150px;
+}
+.frmselect select,  .frmselect input{
+    width: 100%;
+    height: 40px;
+    background-color: #fff;
+    border: none;
+    border-right: 1px solid #e8eaef;
+    border-bottom: 2px solid #e8eaef;
+    padding: 0 12px;
+}
+.frmselect .chosen-container{
+    height: 40px;
+}
+.frmselect .chosen-container-single .chosen-single{
+    border: none;
+    border-right: 1px solid #e8eaef;
+    border-bottom: 2px solid #e8eaef;
+    font-size: 14px;
+    color: #555555;
+}
+.frmbutton button{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    border: none;
+    background-color: #d6382d;
+    color: #fff;
+    border-radius: 25px;
+}
+.frmbutton button i{
+    margin-right: 7px;
+}
+.frmbutton button:hover{
+    background-color: #1e1e20;
+}
+.frmresults{
+    position: relative;
+}
+.frmresults .rstitle{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    position: relative;
+    height: 40px;
+    background-color: #fff;
+    border: none;
+    border-right: 1px solid #e8eaef;
+    border-bottom: 2px solid #e8eaef;
+    padding: 0 35px 0 12px;
+    cursor: pointer;
+}
+.frmresults .rstitle::before{
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    right: 15px;
+    width: 8px;
+    height: 5px;
+    background-image: url('../images/iselect.png');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+}
+.frmresults .rstitle span{
+    color: #666666;
+    font-size: 14px;
+    font-style: italic;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+}
+.frmresults .reconts {
+    position: absolute;
+    z-index: 2;
+    top: 100%;
+    right: 0;
+    width: 100%;
+    min-width: 270px;
+    background-color: rgba(255, 255, 255, 0.8);
+    opacity: 0;
+    pointer-events: none;
+    -webkit-transition: all 0.3s linear;
+    -o-transition: all 0.3s linear;
+    transition: all 0.3s linear;
+}
+.frmresults.active .reconts{
+    opacity: 1;
+    pointer-events: auto;
+}
+.frmresults .ctscroll{
+    max-height: 500px;
+    overflow: hidden;
+    overflow-y: auto;
+}
+.frmresults .ctscroll::-webkit-scrollbar{
+    width: 10px;
+    background-color: transparent;
+}
+.frmresults .ctscroll::-webkit-scrollbar-thumb {
+    background-color: #c6cad2;
+    border-radius: 25px;
+    width: 10px;
+}
+.itresults{
+    border-bottom: 1px solid #d5dae3;
+    padding: 10px 15px;
+    cursor: pointer;
+    -webkit-transition: all 0.3s linear;
+    -o-transition: all 0.3s linear;
+    transition: all 0.3s linear;
+    margin-right: -10px;
+}
+.itresults:hover{
+    background-color: #edf3fd;
+}
+.itresults .vvtitle{
+    margin-bottom: 10px;
+    color: #d6382d;
+}
+.itresults .vvtitle, .itresults .vvtitle h3{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+}
+.itresults .vvconts{
+    font-size: 13px;
+    line-height: 21px;
+    font-weight: 300;
+} 
+.itresults .vvconts li{
+    margin-bottom: 5px;
+    position: relative;
+    padding-left: 22px;
+}
+.itresults .vvconts li:last-child{
+    margin-bottom: 0;
+}
+.itresults .vvconts li::before{
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #d6382d;
+}
+/* <=== hplocatimm ===> */
+
+/* <=== hplocatihh ===> */
+.hplocatihh{
+    padding: 25px 0 1px;
+    background-color: #e6eefb;
+}
+.tplocatihh .hhgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -25px;
+}
+.tplocatihh .hhgrip > div{
+    padding: 0 25px;
+    width: 50%;
+    margin-bottom: 45px;
+}
+.itlocatihh .hhtitle{
+    margin-bottom: 15px;
+    color: #d6382d;
+}
+.itlocatihh .hhtitle, .itlocatihh .hhtitle h3{
+    font-size: 26px;
+    line-height: 34px;
+    font-weight: 600;
+}
+.itlocatihh .ctgrip{
+    display: flex;
+    margin: 0 -10px;
+}
+.itlocatihh .ctgrip > div{
+    padding: 0 10px;
+}
+.itlocatihh .ctgrip .lcol{
+    width: 240px;
+}
+.itlocatihh .ctgrip .rcol{
+    width: calc(100% - 240px);
+}
+.itlocatihh .thumb{
+    position: relative;
+    padding-top: 75%;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.itlocatihh .thumb img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.itlocatihh .decss{
+    padding: 10px 0 0 0;
+}
+.itlocatihh .dstitle{
+    margin-bottom: 5px;
+    color: #000000;
+}
+.itlocatihh .dstitle, .itlocatihh .dstitle h3{
+    font-size: 18px;
+    line-height: 27px;
+    font-weight: 600;
+}
+.itlocatihh .dsponsi{
+    color: #03a9f4;
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 5px;
+}
+.itlocatihh .dsinfos{
+    color: #7a7a7a;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: -1px;
+}
+/* <=== hplocatihh ===> */
+
+/* <=== hplocatibb ===> */
+.hplocatibb{
+    padding: 40px 0 60px;
+    background-color: #f4f7fc;
+}
+.tplocatibb .bbgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -25px;
+}
+.tplocatibb .bbgrip > div{
+    padding: 0 25px;
+    width: 50%;
+}
+.tplocatibm{
+    text-align: center;
+}
+.tplocatibm .bmtitle{
+    margin-bottom: 15px;
+    color: #d6382d;
+}
+.tplocatibm .bmtitle, .tplocatibm .bmtitle h2{
+    font-size: 40px;
+    line-height: 55px;
+    font-weight: 600;   
+}
+.tplocatibm .bmconts{
+    margin-bottom: 25px;
+    font-size: 20px;
+    line-height: 30px;
+    color: #000000;
+}
+.tplocatibm .bmviews a{
+    display: inline-block;
+    padding: 20px 50px;
+    font-size: 22px;
+    line-height: 35px;
+    background-color: #d6382d;
+    color: #fff;
+    border-radius: 45px;
+}
+.tplocatibm .bmviews a span{
+    display: inline-block;
+    padding-left: 48px;
+    position: relative;
+}
+.tplocatibm .bmviews a span::before{
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+}
+.tplocatibh .bhtitle{
+    margin-bottom: 15px;
+    color: #000000;
+}
+.tplocatibh .bhtitle, .tplocatibh .bhtitle h2{
+    font-size: 40px;
+    line-height: 55px;
+    font-weight: 600;
+}
+.tplocatibh .bhcapts{
+    color: #000000;
+    font-size: 16px;
+    line-height: 24px;
+    margin-bottom: 20px;
+}
+.tplocatibh .frmgroup{
+    margin-bottom: 15px;
+}
+.tplocatibh .frmgroup label{
+    display: block;
+    color: #7a7a7a;
+    font-size: 16px;
+    line-height: 24px;
+}
+.tplocatibh .frmgroup label span{
+    color: #d6382d;
+}
+.tplocatibh .frmgroup input, .tplocatibh .frmgroup textarea{
+    width: 100%;
+    height: 50px;
+    border: 1px solid #dddddd;
+    padding: 18px;
+    border-radius: 5px;
+    font-size: 16px;
+    line-height: 24px;
+}
+.tplocatibh .frmgroup input::-webkit-input-placeholder {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 24px;
+}
+.tplocatibh .frmgroup input:-ms-input-placeholder {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 24px;
+}
+.tplocatibh .frmgroup input::placeholder {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 24px;
+}
+.tplocatibh .frmgroup textarea::-webkit-input-placeholder {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 24px;
+}
+.tplocatibh .frmgroup textarea:-ms-input-placeholder {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 24px;
+}
+.tplocatibh .frmgroup textarea::placeholder {
+    color: #aaaaaa;
+    font-size: 16px;
+    line-height: 24px;
+}
+.tplocatibh .frmbutton button{
+    height: 50px;
+    font-size: 16px;
+}
+/* <=== hplocatibb ===> */
+
+@media all and (max-width: 1200px){
+
+}
+@media all and (max-width: 991px){
+    /* <=== hplocatimm ===> */
+    .hplocatimm{
+        padding: 20px 0 0;
+    }
+    .tplocatima .frmgrip .mcol{
+        width: 33.33333%;
+        margin-bottom: 10px;
+    }
+    .tplocatima .frmgrip .hcol, .tplocatima .frmgrip .bcol{
+        width: 50%;
+        margin-bottom: 10px;
+    }
+    .tplocatima{
+        margin-bottom: 20px;
+    }
+    .tplocatima .madecss{
+        font-size: 14px;
+        line-height: 22px;
+        /* text-align: justify; */
+        margin-bottom: 15px;
+    }
+    .frmresults .ctscroll{
+        max-height: 390px;
+    }
+    /* <=== hplocatimm ===> */
+
+    /* <=== hplocatihh ===> */
+    .tplocatihh .hhgrip{
+        margin: 0 -10px;
+    }
+    .tplocatihh .hhgrip > div{
+        padding: 0 10px;
+        margin-bottom: 20px;
+    }
+    .itlocatihh .hhtitle, .itlocatihh .hhtitle h3{
+        font-size: 20px;
+        line-height: 30px;
+    }
+    .itlocatihh .ctgrip{
+        margin: 0 -7px;
+    }
+    .itlocatihh .ctgrip > div{
+        padding: 0 7px;
+    }
+    .itlocatihh .ctgrip .lcol{
+        width: 125px;
+    }
+    .itlocatihh .ctgrip .rcol{
+        width: calc(100% - 125px);
+    }
+    .itlocatihh .thumb{
+        border-radius: 5px;
+    }
+    .itlocatihh .decss{
+        padding: 0;
+    }
+    .itlocatihh .dstitle, .itlocatihh .dstitle h3{
+        font-size: 16px;
+        line-height: 24px;
+    }
+    .itlocatihh .dsponsi, .itlocatihh .dsinfos{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    /* <=== hplocatihh ===> */
+
+    /* <=== hplocatibb ===> */
+    .hplocatibb{
+        padding: 25px 0 45px;
+    }
+    .tplocatibb .bbgrip > div{
+        width: 100%;
+    }
+    .tplocatibb .bbgrip .mcol{
+        margin-bottom: 30px;
+    }
+    .tplocatibm .bmtitle, .tplocatibm .bmtitle h2{
+        font-size: 30px;
+        line-height: 40px;
+    }
+    .tplocatibm .bmconts{
+        font-size: 18px;
+        line-height: 27px;
+    }
+    .tplocatibm .bmviews a{
+        font-size: 20px;
+        padding: 15px 45px;
+    }
+    .tplocatibm .bmviews a span{
+        padding-left: 36px;
+    }
+    .tplocatibh .bhtitle{
+        margin-bottom: 10px;
+    }
+    .tplocatibh .bhtitle, .tplocatibh .bhtitle h2{
+        font-size: 25px;
+        line-height: 35px;
+    }
+    .tplocatibh .bhcapts{
+        font-size: 14px;
+        line-height: 24px;
+    }
+    /* <=== hplocatibb ===> */
+}
+@media all and (max-width: 767px){
+    /* <=== hplocatimm ===> */
+    .tplocatima .frmgrip .mcol, .tplocatima .frmgrip .hcol{
+        width: 50%;
+    }
+    .tplocatima .frmgrip .bcol{
+        width: 100%;
+    }
+    /* <=== hplocatimm ===> */
+
+    /* <=== hplocatihh ===> */
+    .tplocatihh .hhgrip > div{
+        width: 100%;
+    }
+    /* <=== hplocatihh ===> */
+}

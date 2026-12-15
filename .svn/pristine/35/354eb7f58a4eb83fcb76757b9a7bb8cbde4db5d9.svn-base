@@ -1,0 +1,433 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml">
+<head>
+    <meta name="viewport" content="width=device-width, maximum-scale=2.0, user-scalable=yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Trang chủ</title> 
+    <!-- DÙNG CHUNG CHO TÒAN SITE -->
+    <link href="js/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="js/slick/slick.css" rel="stylesheet" type="text/css" />
+    <link href="js/menumobile/menumobile.css" rel="stylesheet" type="text/css" />
+    <link href="js/datepicker/datepicker.css" rel="stylesheet" type="text/css" />
+    <link href="js/fancybox3/jquery.fancybox.css" rel="stylesheet" type="text/css" media="screen"/>
+    <link href="style/font/fontawesome5/css/all.css" rel="stylesheet" type="text/css" />
+    <link href="style/screen.css" rel="stylesheet" type="text/css" />
+    <link href="js/chosen/chosen.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/jquery-migrate.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="js/slick/slick.js"></script>
+    <script type="text/javascript" src="js/menumobile/menumobile.js"></script>
+    <script type="text/javascript" src="js/datepicker/datepicker.js"></script>
+    <script type="text/javascript" src="js/fancybox3/jquery.fancybox.js"></script>
+    <script type="text/javascript" src="js/core.js"></script>
+    <script type="text/javascript" src="js/style.js"></script>
+    <script type="text/javascript" src="js/chosen/chosen.jquery.js"></script>
+    <script type="text/javascript" src="js/mnfixed/mnfixed.js"></script>
+    <!--===MODULE PAGE==-->
+    <link href="style/esg.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/esg/esg.js"></script>
+    <!--===MODULE PAGE==-->
+    <!--===LAZYLOADING===-->
+    <script type="text/javascript" src="js/my_effect_scroll/my_effect_scroll.js"></script>
+    <link href="style/animate.css" rel="stylesheet" type="text/css" />
+    <!--===LAZYLOADING===-->
+</head>
+<body >
+    <div id="vnt-wrapper">
+        <div id="vnt-container">
+            <!--==BEGIN - HEADER==-->
+            <div id="vnt-header">
+                <div class="vntheader">
+                    <div class="wrapping">
+                        <div class="vhheader">
+                            <div class="hdgrip">
+                                <div class="mcol">
+                                    <div class="tpmnmobihd hidden-md hidden-lg">
+                                        <div class="menu_mobile">
+                                            <div class="icon_menu">
+                                                <span class="style_icon"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="hcol">
+                                    <div class="hptoolhead">
+                                        <div class="grtool">
+                                            <div class="tmcol hidden-xs hidden-sm">
+                                                <div class="tpsubmnhead vleft">
+                                                    <ul>
+                                                        <li class=""><a href="index.html">Home</a></li>
+                                                        <li><a href="2_dan_on_canada_about_01.html">About Us</a></li>
+                                                        <li class=""><a href="3_dan_on_canada_product_01.html">Products</a>
+                                                            <ul>
+                                                                <li><a href=""><span>Dan-D Pak</span></a>
+                                                                    <ul>
+                                                                        <li><a href="">Cereals</a></li>
+                                                                        <li><a href="">Nuts</a></li>
+                                                                        <li><a href="">Fruits</a></li>
+                                                                        <li><a href="">Mixes</a></li>
+                                                                        <li><a href="">Snacks</a></li>
+                                                                    </ul>
+                                                                </li>
+                                                                <li><a href="">Dan-D Bulk</a></li>
+                                                                <li><a href="">Dan-D Organic</a></li>
+                                                            </ul>
+                                                        </li>
+                                                        <li class=""><a href="4_dan_on_canada_recipes_01.html">Recipes</a></li> 
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="thcol">
+                                                <div class="tplogohead">
+                                                    <h2><a href="index.html"><img src="images/logo.png" alt=""></a></h2>
+                                                </div>
+                                            </div>
+                                            <div class="tmcol hidden-xs hidden-sm">
+                                                <div class="tpsubmnhead vright">
+                                                    <ul>
+                                                        <li class=""><a href="5_dan_on_canada_locations_01.html">Locations</a></li>
+                                                        <li class="current"><a href="6_dan_on_canada_esg_01.html">ESG</a></li>
+                                                        <li><a href="7_dan_on_canada_investor-relation_01.html">Investor Relation</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mcol">
+                                    <div class="tplanghead">
+                                        <div class="lhtitle">
+                                            <div class="tticon">
+                                                <img src="images/flag-en.svg" alt="">
+                                            </div>
+                                            <div class="ttdecs">
+                                                EN
+                                            </div>
+                                        </div>
+                                        <div class="lhconts">
+                                            <ul>
+                                                <li><a href=""><img src="images/flag-vn.svg" alt=""><span>Việt nam</span></a></li>
+                                                <li><a href=""><img src="images/flag-en.svg" alt=""><span>English</span></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--==END - HEADER==-->
+            <!--==BEGIN - CONTENT==-->
+            <div id="vnt-content">
+                <div class="gdmaintop">
+                    <div class="vnt-main-top">
+                        <div id="vnt-slide" class="slick-init">
+                            <div class="item">
+                                <div class="img">
+                                    <img src="images/esg/banner.jpg" alt="" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gdcontent">
+                    <div class="vhesginfpg">
+                        <div class="vhdetailpg">
+                            <div class="vhpadding-lg-top-30 vhpadding-lg-bottom-30 vhpadding-sm-top-20 vhpadding-sm-bottom-20">
+                                <div class="wrapper">
+                                    <div class="wraps">
+                                        <div class="vnttitledt vcenter">
+                                            <h1>Welcoming the New Consul General of Canada and Dan On Foods' CSR Commitment</h1>
+                                        </div>
+                                        <div class="vntcontsdt">
+                                            <div class="vdatedetail">
+                                                <span class="fa-clock">Wednesday, March 30, 2023 - 10:30 (GMT+7)</span>
+                                            </div>
+                                            <div class="the-content">
+                                                <p><strong>Welcoming the New Consul General of Canada and Dan On Foods' CSR Commitment</strong></p>
+                                                <p></p>
+                                                <p></p>
+                                                <p>Binh Duong, 23rd Oct 2023</p>
+                                                <p></p>
+                                                <p></p>
+                                                <p>It is with great honor that Dan On Foods Corporation extended a warm welcome to Mrs. Annie Dubé, the distinguished new Consul General of Canada in Vietnam, during her visit to our My Phuoc 3 factory on the 23rd of October, 2023. Mr. Dan On – our Chairman, extended heartfelt congratulations on Mrs. Annie Dubé's recent appointment.</p>
+                                                <p></p>
+                                                <p><img src="images/esg/dt.jpg" alt=""></p>
+                                                <p></p>
+                                                <p>During the meeting, both Mrs. Annie Dubé and Chairman Mr. Dan On engaged in a discussion on the dynamic business landscape in Vietnam, emphasizing strategies to enhance the bilateral trade relations between Canada and Vietnam. Mrs. Annie Dubé lauded Dan On Foods' commitment to sustainable practices, including the implementation of cutting-edge technology, solar energy systems, rainwater harvesting facilities, and a robust focus on the well-being of its workforce. Impressed by the company's comprehensive efforts, Mrs. Annie Dubé commended the provision of facilities catering to the physical and mental welfare of the employees. </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="vhsharespg">
+                            <div class="wrapper">
+                                <div class="hpsharespg">
+                                    <div class="sstext">Share:</div>
+                                    <div class="ssinfo">
+                                        <ul>
+                                            <li><a href=""><img src="images/ishare1.png" alt=""></a></li>
+                                            <li><a href=""><img src="images/ishare2.png" alt=""></a></li>
+                                            <li><a href=""><img src="images/ishare3.png" alt=""></a></li>
+                                            <li><a href=""><img src="images/ishare4.png" alt=""></a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="vhortherpg vbggrand">
+                            <div class="vhpadding-lg-top-40 vhpadding-lg-bottom-60 vhpadding-sm-top-30 vhpadding-sm-bottom-40">
+                                <div class="wrapper">
+                                    <div class="vnttitle vpage vcenter">
+                                        <h2>Other News</h2>
+                                    </div>
+                                    <div class="vntconts">
+                                        <div class="slorther vhbtnslick vhbtnslickam vresam vhslickload vhslick-lg-15 vhslick-sm-10">
+                                            <div class="colsl">
+                                                <div class="itesginfhh">
+                                                    <div class="thumb">
+                                                        <a class="vhthumbzoom vhthumb-65 vhthumb-full" href="6_dan_on_canada_esg_detail_01.html">
+                                                            <img src="images/esg/img1.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                    <div class="decss">
+                                                        <div class="dsdates">
+                                                            12/12/2023 
+                                                        </div>
+                                                        <div class="dstitle">
+                                                            <h3><a href="6_dan_on_canada_esg_detail_01.html">Dan On foundation - planet  smile for kids society </a></h3>
+                                                        </div>
+                                                        <div class="dsreads">
+                                                            <div class="viewread">
+                                                                <a href="6_dan_on_canada_esg_detail_01.html">Read more</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="colsl">
+                                                <div class="itesginfhh">
+                                                    <div class="thumb">
+                                                        <a class="vhthumbzoom vhthumb-65 vhthumb-full" href="6_dan_on_canada_esg_detail_01.html">
+                                                            <img src="images/esg/img2.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                    <div class="decss">
+                                                        <div class="dsdates">
+                                                            12/12/2023 
+                                                        </div>
+                                                        <div class="dstitle">
+                                                            <h3><a href="6_dan_on_canada_esg_detail_01.html">Dan On foundation - planet  smile for kids society</a></h3>
+                                                        </div>
+                                                        <div class="dsreads">
+                                                            <div class="viewread">
+                                                                <a href="6_dan_on_canada_esg_detail_01.html">Read more</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="colsl">
+                                                <div class="itesginfhh">
+                                                    <div class="thumb">
+                                                        <a class="vhthumbzoom vhthumb-65 vhthumb-full" href="6_dan_on_canada_esg_detail_01.html">
+                                                            <img src="images/esg/img3.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                    <div class="decss">
+                                                        <div class="dsdates">
+                                                            12/12/2023 
+                                                        </div>
+                                                        <div class="dstitle">
+                                                            <h3><a href="6_dan_on_canada_esg_detail_01.html">Dan On foundation - planet  smile for kids society</a></h3>
+                                                        </div>
+                                                        <div class="dsreads">
+                                                            <div class="viewread">
+                                                                <a href="6_dan_on_canada_esg_detail_01.html">Read more</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="colsl">
+                                                <div class="itesginfhh">
+                                                    <div class="thumb">
+                                                        <a class="vhthumbzoom vhthumb-65 vhthumb-full" href="6_dan_on_canada_esg_detail_01.html">
+                                                            <img src="images/esg/img4.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                    <div class="decss">
+                                                        <div class="dsdates">
+                                                            12/12/2023 
+                                                        </div>
+                                                        <div class="dstitle">
+                                                            <h3><a href="6_dan_on_canada_esg_detail_01.html">Dan On foundation - planet  smile for kids society</a></h3>
+                                                        </div>
+                                                        <div class="dsreads">
+                                                            <div class="viewread">
+                                                                <a href="6_dan_on_canada_esg_detail_01.html">Read more</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="colsl">
+                                                <div class="itesginfhh">
+                                                    <div class="thumb">
+                                                        <a class="vhthumbzoom vhthumb-65 vhthumb-full" href="6_dan_on_canada_esg_detail_01.html">
+                                                            <img src="images/esg/img1.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                    <div class="decss">
+                                                        <div class="dsdates">
+                                                            12/12/2023 
+                                                        </div>
+                                                        <div class="dstitle">
+                                                            <h3><a href="6_dan_on_canada_esg_detail_01.html">Dan On foundation - planet  smile for kids society </a></h3>
+                                                        </div>
+                                                        <div class="dsreads">
+                                                            <div class="viewread">
+                                                                <a href="6_dan_on_canada_esg_detail_01.html">Read more</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--==END - CONTENT==-->
+            <!--==BEGIN - FOOTER==-->
+            <div id="vnt-footer">
+                <div class="vntfooter">
+                    <div class="wrapping">
+                        <div class="vhfooter">
+                            <div class="grfoot">
+                                <div class="mcol">
+                                    <div class="tplogofoot">
+                                        <h2><a href="index.html"><img src="images/logoft.png" alt=""></a></h2>
+                                    </div>
+                                    <div class="tpcopyfoot hidden-xs hidden-sm">
+                                        <div class="copy">
+                                            Copyright © 2023 Dan-D Foods Ltd.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="hcol">
+                                    <div class="tplinkfoot">
+                                        <div class="lktitle">
+                                            <h3>Global Company</h3>
+                                        </div>
+                                        <div class="lkconts">
+                                            <ul>
+                                                <li><a href="">Dan - D Foods ( Vancouver)</a></li>
+                                                <li><a href="">Dan - D - Pak (Qingdao)</a></li>
+                                                <li><a href="">Dan - D Foods (Toronto)</a></li>
+                                                <li><a href="">Dan - D Foods (Hong Kong)</a></li>
+                                                <li><a href="">Dan - D - Pak (USA)</a></li>
+                                                <li><a href="">DAN - D Foods (Thailand)</a></li>
+                                                <li><a href="">Dan D Pak Co., Ltd (Taiwan)</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bcol">
+                                    <div class="tpformfoot">
+                                        <div class="frtitle">
+                                            <h3>Sign up for</h3>
+                                        </div>
+                                        <div class="frnotes">Get new information and incentives from us </div>
+                                        <div class="frconts">
+                                            <form action="">
+                                                <div class="ctponsi">
+                                                    <input type="text" name="" id="" placeholder="Email">
+                                                    <button><i class="far fa-envelope"></i></button>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                    <div class="tpsocifoot">
+                                        <ul>
+                                            <li><a href=""><img src="images/isoc1.png" alt=""></a></li>
+                                            <li><a href=""><img src="images/isoc2.png" alt=""></a></li>
+                                            <li><a href=""><img src="images/isoc3.png" alt=""></a></li>
+                                            <li><a href=""><img src="images/isoc4.png" alt=""></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="tpcopyfoot hidden-md hidden-lg">
+                                        <div class="copy">
+                                            Copyright © 2023 Dan-D Foods Ltd.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--==END - FOOTER==-->
+        </div>
+    </div>
+    <!--==BEGIN MENUMB==-->
+    <div class="menu_mobile">
+        <div class="divmm">
+            <div class="mmContent">
+                <div class="mmMenu">
+                    <ul class="mmMain">
+                        <li class="current"><a href="index.html">Home</a></li>
+                        <li><a href="2_dan_on_canada_about_01.html">About Us </a></li>
+                        <li><a href="3_dan_on_canada_product_01.html">Products </a>
+                            <ul>
+                                <li><a href=""><span>Dan-D Pak</span></a>
+                                    <ul>
+                                        <li><a href="">Cereals</a></li>
+                                        <li><a href="">Nuts</a></li>
+                                        <li><a href="">Fruits</a></li>
+                                        <li><a href="">Mixes</a></li>
+                                        <li><a href="">Snacks</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="">Dan-D Bulk</a></li>
+                                <li><a href="">Dan-D Organic</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="4_dan_on_canada_recipes_01.html">Recipes</a></li>
+                        <li><a href="5_dan_on_canada_locations_01.html">Locations</a></li>
+                        <li><a href="6_dan_on_canada_esg_01.html">ESG</a></li>
+                        <li><a href="7_dan_on_canada_investor-relation_01.html">Investor Relation</a></li>
+                    </ul>
+                </div>
+                <div class="close-mmenu">
+                    <span></span>
+                </div>
+            </div>
+            <div class="divmmbg"></div>
+        </div>
+    </div>
+    <!--==BEGIN MENUMB==-->
+    <div class="vnt-tool">
+        <div id="vnt-menu-fixed" >
+            <ul>
+                <li class="fxmaps">
+                    <a href=""><i class="fa fa-map-marker-alt"></i></a>
+                    <span><a href="">Liên hệ</a></span>
+                </li>
+
+                <li class="fxtop go_top">
+                    <a href="javascript:void(0)" onclick="jQuery('html,body').animate({scrollTop: 0},1000);"><i class="fa fa-angle-up"></i></a>
+                    <span>Đi lên trên</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

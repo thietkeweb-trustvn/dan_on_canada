@@ -1,0 +1,557 @@
+/* <=== bannerhome ===> */
+.skitter ul{
+    display: block;
+}
+.skitter{
+    max-width: 1920px;
+    /* height: auto; */
+    margin-bottom: 0!important;
+}
+.skitter .info_slide_dots{
+    opacity: 0;
+    pointer-events: none;
+    /* display: none!important; */
+}
+.skitter .container_skitter{
+    width: 100%;
+}
+.skitter .box_clone img{
+    width: 100%;
+    max-width: none;
+}
+.slbannerhh .item{
+    position: relative;
+}
+.slbannerhh .banvdimg{
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+}
+.slbannerhh .banvdimg .bg, .slbannerhh .banvdimg video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+.slbannerhh .banvdimg .bg{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    -webkit-animation: immortalkenburns 20000ms linear 0s infinite alternate;
+    animation: immortalkenburns 20000ms linear 0s infinite alternate;
+}
+@-webkit-keyframes immortalkenburns{
+	0%{-webkit-transform:scale(1);-webkit-transition:-webkit-transform 20000ms linear 0ms}
+	100%{-webkit-transform:scale(1.2);-webkit-transition:-webkit-transform 20000ms linear 0ms}
+}
+@-moz-keyframes immortalkenburns{
+	0%{-moz-transform:scale(1);-moz-transition:-moz-transform 20000ms linear 0ms}
+	100%{-moz-transform:scale(1.2);-moz-transition:-moz-transform 20000ms linear 0ms}
+}
+@-ms-keyframes immortalkenburns{
+	0%{-ms-transform:scale(1);-ms-transition:-ms-transform 20000ms linear 0ms}
+	100%{-ms-transform:scale(1.2);-ms-transition:-ms-transform 20000ms linear 0ms}
+}
+@-o-keyframes immortalkenburns{
+	0%{-o-transform:scale(1);-o-transition:-o-transform 20000ms linear 0ms}
+	100%{-o-transform:scale(1.2);-o-transition:-o-transform 20000ms linear 0ms}
+}
+@keyframes immortalkenburns{
+	0%{transform:scale(1);transition:transform 20000ms linear 0ms}
+	100%{transform:scale(1.2);transition:transform 20000ms linear 0ms}
+}
+.slbannerhh .banvdimg .bg img{
+    display: none;
+}
+.slbannerhh .banvdimg video{
+    object-fit: cover;
+}
+.slbannerhh .slick-arrow{
+    opacity: 0;
+}
+.slbannerhh:hover .slick-arrow{
+    opacity: 1;
+}
+/* <=== bannerhome ===> */
+
+/* <=== abouthome ===> */
+.abouthome{
+    padding: 60px 0 0 0 ;
+    background-color: #d0dee7;
+}
+.abouthome .abdecss{
+    position: relative;
+    margin-bottom: -230px;
+    z-index: 1;
+}
+.abouthome .dsinner{
+    max-width: 570px;
+    margin-left: auto;
+}
+.abouthome .dstitle{
+    margin-bottom: 10px;
+    color: #000000;
+}
+.abouthome .dstitle, .abouthome .dstitle h2{
+    font-size: 38px;
+    line-height: 47px;
+    font-weight: 600;
+}
+.abouthome .dstends{
+    font-size: 15px;
+    line-height: 23px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+.abouthome .abthumb img{
+    width: 100%;
+}
+/* <=== abouthome ===> */
+
+/* <=== sliderhome ===> */
+.slsliderhh .slick-dots{
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    right: unset;
+}
+.slsliderhh .slick-dots li button{
+    border: 1px solid #7a7a7a;
+}
+.slsliderhh .slick-dots li button::before{
+    display: none;
+}
+.slsliderhh .slick-dots li.slick-active button{
+    background-color: #e1001e;
+    border-color: #e1001e;
+}
+.itsliderhh{
+    position: relative;
+}
+.itsliderhh img{
+    width: 100%;
+}
+.itsliderhh .decss{
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 1250px;
+    padding: 0 20px;
+    margin: 0 auto;
+    z-index: 2;
+}
+.itsliderhh .viewall a{
+    min-width: 160px;
+    text-align: center;
+    font-size: 15px;
+    line-height: 24px;
+}
+/* <=== sliderhome ===> */
+
+/* <=== boxallhome ===> */
+.boxallhome{
+    background-color: #f4f7fc;
+    padding: 90px 0 10px;
+}
+/* <=== boxallhome ===> */
+
+/* <=== recipeshome ===> */
+.recipeshome{
+    background-color: #fff;
+    box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.08);
+    margin-bottom: 90px;
+}
+.tprecipesha{
+    position: relative;
+    margin-bottom: 30px;
+}
+.tprecipesha .hatitle{
+    position: absolute;
+    top: 40px;
+    left: 50px;
+    max-width: 365px;
+    z-index: 2;
+}
+.tprecipesha .hatitle, .tprecipesha .hatitle h2{
+    font-size: 38px;
+    line-height: 50px;
+    font-weight: 600;
+}
+.tprecipesha .hatitle, .tprecipesha .hatitle a{
+    color: #000000;
+}
+.itrecipesha .hagrip{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+}
+.itrecipesha .hagrip .lcol{
+    width: 34.783%;
+}
+.itrecipesha .hagrip .rcol{
+    width: calc(100% - 34.783%);
+}
+.itrecipesha .decss{
+    padding: 130px 50px;
+}
+.itrecipesha .dstitle{
+    margin-bottom: 10px;
+}
+.itrecipesha .dstitle, .itrecipesha .dstitle h3{
+    font-size: 25px;
+    line-height: 35px;
+    font-weight: 600;
+}
+.itrecipesha .dstitle, .itrecipesha .dstitle a{
+    color: #000000;
+}
+.itrecipesha .dstitle a:hover{
+    color: #e1001e;
+}
+.itrecipesha .dsconts{
+    margin-bottom: 35px;
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: 300;
+}
+.itrecipesha .thumb img{
+    width: 100%;
+}
+.tprecipeshb .hbgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+.tprecipeshb .hbgrip > div{
+    padding: 0 15px;
+    width: 25%;
+    margin-bottom: 20px;
+}
+.itrecipeshb .thumb{
+    margin-bottom: 20px;
+}
+.itrecipeshb .decss{
+    padding: 0 20px;
+}
+.itrecipeshb .dstitle, .itrecipeshb .dstitle h3{
+    font-size: 20px;
+    line-height: 26px;
+    font-weight: 400;
+}
+/* <=== recipeshome ===> */
+
+/* <=== infosmshome ===> */
+.infosmshome{
+    margin-bottom: 70px;
+}
+.itinfosmshh{
+    margin-bottom: 90px;
+}
+.itinfosmshh:last-child{
+    margin-bottom: 0;
+}
+.itinfosmshh .hhgrip{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+}
+.itinfosmshh.vchange .hhgrip{
+    align-items: flex-start;
+    align-content: flex-start;
+}
+.itinfosmshh .hhgrip > div{
+    width: 50%;
+}
+.itinfosmshh:nth-child(even) .hhgrip .mcol, .itinfosmshh.vchange .hhgrip .mcol{
+    order: 2;
+}
+.itinfosmshh .thumb img{
+    width: 100%;
+}
+.itinfosmshh .decss{
+    padding: 0 15px;
+}
+.itinfosmshh .dswrap{
+    max-width: 455px;
+    width: 100%;
+    margin: 0 auto;
+}
+.itinfosmshh .dstitle{
+    margin-bottom: 15px;
+}
+.itinfosmshh .dstitle, .itinfosmshh .dstitle h3{
+    font-size: 38px;
+    line-height: 50px;
+    font-weight: 600;
+}
+.itinfosmshh .dsconts{
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: 300;
+    margin-bottom: 30px;
+    text-align: justify;
+} 
+/* <=== infosmshome ===> */
+
+/* <=== certicihome ===> */
+.certicihome{
+    margin-bottom: 80px;
+}
+.itcerticihh a{
+    display: block;
+    padding-top: 100%;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #e1e1e2;
+    border-radius: 100%;
+    background-color: #fff;
+}
+.itcerticihh a:hover{
+    border-color: #e1001e;
+}
+.itcerticihh a img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 80%;
+    max-height: 80%;
+}
+/* <=== certicihome ===> */
+
+/* <=== cataloghome ===> */
+.cataloghome{
+    margin-bottom: 80px;
+}
+.slcataloghh .slick-list{
+    padding-top: 5px;
+}
+.itcataloghh .thumb{
+    margin-bottom: 25px;
+}
+.itcataloghh .thumb a{
+    padding-top: 129.55%;
+    box-shadow: 0 0 8px 0 rgba(0, 0, 0, 0.08);
+}
+.itcataloghh .decss{
+    text-align: center;
+}
+.itcataloghh .dstitle{
+    margin-bottom: 20px;
+}
+.itcataloghh .dstitle, .itcataloghh .dstitle h3{
+    font-size: 18px;
+    line-height: 27px;
+    font-weight: 400;
+}
+/* <=== cataloghome ===> */
+
+@media all and (max-width: 1350px){
+    /* <=== abouthome ===> */
+    .abouthome{
+        padding: 25px 0 0 0;
+    }
+    .abouthome .abdecss{
+        margin-bottom: -100px;
+    }
+    /* <=== abouthome ===> */
+
+}
+@media all and (max-width: 1200px){
+    /* <=== boxallhome ===> */
+    .boxallhome{
+        padding: 40px 0 10px;
+    }
+    /* <=== boxallhome ===> */
+
+    /* <=== recipeshome ===> */
+    .itrecipesha .decss{
+        padding: 75px 20px;
+    }
+    .tprecipesha .hatitle{
+        top: 20px;
+        left: 20px;
+    }
+    .tprecipesha .hatitle, .tprecipesha .hatitle h2{
+        font-size: 30px;
+        line-height: 45px;
+    }
+    .itrecipesha .dstitle, .itrecipesha .dstitle h3{
+        font-size: 20px;
+        line-height: 30px;
+    }
+    .itrecipesha .dsconts{
+        font-size: 14px;
+        line-height: 21px;
+        margin-bottom: 20px;
+    }
+    /* <=== recipeshome ===> */
+}
+@media all and (max-width: 991px){
+    /* <=== bannerhome ===> */
+    .slbannerhh .banvdimg{
+        height: auto;
+        padding-top: 51.316%;
+    }
+    /* <=== bannerhome ===> */
+
+    /* <=== abouthome ===> */
+    .abouthome .abdecss{
+        margin-bottom: -20px;
+        text-align: center;
+    }
+    .abouthome .dsinner{
+        max-width: 100%;
+    }
+    .abouthome .dstitle, .abouthome .dstitle h2{
+        font-size: 25px;
+        line-height: 35px;
+    }
+    .abouthome .dstends{
+        font-size: 14px;
+        line-height: 22px;
+        text-align: justify;
+        text-align-last: center;
+    }
+    /* <=== abouthome ===> */
+
+    /* <=== recipeshome ===> */
+    .recipeshome{
+        margin-bottom: 30px;
+    }
+    .tprecipesha .hatitle{
+        position: static;
+        text-align: center;
+    }
+    .itrecipesha .hagrip{
+        flex-direction: column-reverse;
+    }
+    .itrecipesha .hagrip .rcol{
+        width: 100%;
+    }
+    .itrecipesha .hagrip .lcol{
+        width: 100%;
+    }
+    .tprecipesha .hatitle{
+        padding: 20px 15px;
+    }
+    .tprecipesha .hatitle, .tprecipesha .hatitle h2{
+        font-size: 25px;
+        line-height: 35px;
+    }
+    .itrecipesha .decss{
+        padding: 15px 20px 20px;
+    }
+    .tprecipesha{
+        margin-bottom: 15px;
+    }
+    .tprecipeshb .hbgrip > div{
+        width: 50%;
+    }
+    /* <=== recipeshome ===> */
+
+    /* <=== sliderhome ===> */
+    .slsliderhh .slick-dots{
+        bottom: 60px;
+    }
+    .sliderhome {
+        background-color: #f4f7fc;
+    }
+    .itsliderhh .decss{
+        position: static;
+        transform: unset;
+        left: unset;
+        padding-top: 20px;
+        text-align: center;
+        
+    }
+    /* <=== sliderhome ===> */
+
+    /* <=== infosmshome ===> */
+    .infosmshome{
+        margin-bottom: 30px;
+    }
+    .itinfosmshh{
+        margin-bottom: 35px;
+    }
+    .itinfosmshh .hhgrip{
+        flex-direction: column-reverse;
+    }
+    .itinfosmshh .hhgrip > div{
+        width: 100%;
+    }
+    .itinfosmshh:nth-child(even) .hhgrip .mcol, .itinfosmshh.vchange .hhgrip .mcol{
+        order: unset;
+    }
+    .itinfosmshh .dswrap{
+        max-width: 100%;
+    }
+    .itinfosmshh .hhgrip .hcol{
+        margin-bottom: 30px;
+    }
+    .itinfosmshh .decss{
+        text-align: center;
+        padding: 0;
+    }
+    .itinfosmshh .dstitle, .itinfosmshh .dstitle h3{
+        font-size: 25px;
+        line-height: 35px;
+    }
+    .itinfosmshh .dstitle{
+        margin-bottom: 10px;
+    }
+    .itinfosmshh .dsconts{
+        font-size: 14px;
+        line-height: 21px;
+        margin-bottom: 20px;
+        text-align-last: center;
+    }
+    /* <=== infosmshome ===> */
+
+    /* <=== certicihome ===> */
+    .certicihome{
+        margin-bottom: 30px;
+    }
+    /* <=== certicihome ===> */
+
+    /* <=== cataloghome ===> */
+    .cataloghome{
+        margin-bottom: 30px;
+    }
+    .itcataloghh .thumb{
+        margin-bottom: 10px;
+    }
+    .itcataloghh .dstitle{
+        margin-bottom: 10px;
+    }
+    .itcataloghh .dstitle, .itcataloghh .dstitle h3{
+        font-size: 14px;
+        line-height: 21px;
+    }
+    /* <=== cataloghome ===> */
+}
+@media all and (max-width: 767px){
+    /* <=== recipeshome ===> */
+    .tprecipeshb .hbgrip{
+        margin: 0 -10px;
+    }
+    .tprecipeshb .hbgrip > div{
+        padding: 0 10px;
+    }
+    .itrecipeshb .thumb{
+        margin-bottom: 10px;
+    }
+    .itrecipeshb .decss{
+        padding: 0 10px;
+    }
+    .itrecipeshb .dstitle, .itrecipeshb .dstitle h3{
+        font-size: 13px;
+        line-height: 19px;
+    }
+    /* <=== recipeshome ===> */
+}

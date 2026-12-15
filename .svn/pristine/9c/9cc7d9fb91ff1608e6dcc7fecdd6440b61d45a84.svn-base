@@ -1,0 +1,216 @@
+/* <=== tpaboutmm ===> */
+.tpaboutmm{
+    padding: 40px 0 50px;
+    position: relative;
+    z-index: 1;
+}
+.tpaboutmm::before{
+    content: '';
+    background: rgb(212,226,250);
+    background: linear-gradient(180deg, rgba(212,226,250,1) 0%, rgba(250,251,254,1) 100%);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+.tpaboutma{
+    margin-bottom: 50px;
+}
+.tpaboutma .magrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -20px;
+}
+.tpaboutma .magrip > div{
+    padding: 0 20px;
+    width: 50%;
+}
+.tpaboutmm .mmdecss{
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+}
+.tpaboutma .mmdecss{
+    margin-bottom: 50px;
+}
+.tpaboutma .mmthumb{
+    text-align: center;
+}
+.tpaboutma .mathumnb img{
+    width: 100%;
+}
+/* <=== tpaboutmm ===> */
+
+/* <=== tpabouthh ===> */
+.tpaboutha{
+    padding: 30px 0 50px;
+    background-color: #f4f7fc;
+}
+.tpaboutha .haitem{
+    margin-bottom: 25px;
+}
+.tpaboutha .haitem:last-child{
+    margin-bottom: 0;
+}
+.tpaboutha .hatitle{
+    margin-bottom: 15px;
+    color: #000000;
+} 
+.tpaboutha .hatitle, .tpaboutha .hatitle h3{
+    font-size: 24px;
+    line-height: 36px;
+    font-weight: 600;
+}
+.tpaboutha .haconts{
+    font-size: 16px;
+    line-height: 24px;
+}
+.tpaboutha .haconts li{
+    font-style: italic;
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 18px;
+}
+.tpaboutha .haconts li::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 6px;
+    height: 6px;
+    background-color: #d6382d;
+    border-radius: 100%;
+}
+.tpabouthb{
+    padding: 35px 0 75px;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+    z-index: 1;
+}
+.tpabouthb::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #fff;
+    opacity: 0.35;
+    z-index: -1;
+    pointer-events: none;
+}
+.tpabouthb .hbtitle{
+    color: #000000;
+    margin-bottom: 30px;
+}
+.tpabouthb .hbtitle, .tpabouthb .hbtitle h2{
+    font-size: 24px;
+    line-height: 36px;
+    font-weight: 600;
+}
+.tpabouthb .hbthumb{
+    text-align: center;
+}
+/* <=== tpabouthh ===> */
+
+/* <=== tpaboutbb ===> */
+.tpaboutbb{
+    padding: 40px 0 65px;
+    background-color: #f4f7fc;
+}
+.itaboutbb .thumb{
+    margin-bottom: 15px;
+}
+.itaboutbb .thumb a{
+    background-color: #fff;
+}
+.itaboutbb .decss{
+    text-align: center;
+}
+.itaboutbb .dstitle, .itaboutbb .dstitle h3{
+    font-size: 18px;
+    line-height: 27px;
+    font-weight: 400;
+}
+/* <=== tpaboutbb ===> */
+
+@media all and (max-width: 1200px){
+
+}
+@media all and (max-width: 991px){
+    /* <=== tpaboutmm ===> */
+    .tpaboutmm{
+        padding: 20px 0 30px;
+    }
+    .tpaboutma .magrip > div{
+        width: 100%;
+    }
+    .tpaboutma .mmdecss{
+        margin-bottom: 20px;
+    }
+    .tpaboutmm .mmdecss{
+        font-size: 14px;
+        line-height: 22px;
+        text-align: justify;
+    }
+    .tpaboutma .magrip .mcol{
+        margin-bottom: 20px;
+    }
+    .tpaboutma{
+        margin-bottom: 20px
+    }
+    /* <=== tpaboutmm ===> */
+
+    /* <=== tpabouthh ===> */
+    .tpaboutha{
+        padding: 20px 0 25px;
+    }
+    .tpaboutha .hatitle{
+        margin-bottom: 10px;
+    }
+    .tpaboutha .hatitle, .tpaboutha .hatitle h3{
+        font-size: 20px;
+        line-height: 30px;
+    }
+    .tpaboutha .haconts{
+        font-size: 14px;
+        line-height: 22px;
+        text-align: justify;
+    }
+    .tpaboutha .haitem{
+        margin-bottom: 20px;
+    }
+    .tpabouthb{
+        padding: 25px 0 45px;
+    }
+    .tpabouthb .hbtitle{
+        margin-bottom: 20px;
+    }
+    .tpabouthb .hbtitle, .tpabouthb .hbtitle h2{
+        font-size: 20px;
+        line-height: 30px;
+    }
+    /* <=== tpabouthh ===> */
+
+    /* <=== tpaboutbb ===> */
+    .tpaboutbb{
+        padding: 25px 0 40px;
+    }
+    .itaboutbb .thumb{
+        margin-bottom: 10px;
+    }
+    .itaboutbb .dstitle, .itaboutbb .dstitle h3{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    /* <=== tpaboutbb ===> */
+}
+@media all and (max-width: 767px){
+    
+}

@@ -1,0 +1,735 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml">
+<head>
+    <meta name="viewport" content="width=device-width, maximum-scale=2.0, user-scalable=yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Trang chủ</title> 
+    <!-- DÙNG CHUNG CHO TÒAN SITE -->
+    <link href="js/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="js/slick/slick.css" rel="stylesheet" type="text/css" />
+    <link href="js/menumobile/menumobile.css" rel="stylesheet" type="text/css" />
+    <link href="js/datepicker/datepicker.css" rel="stylesheet" type="text/css" />
+    <link href="js/fancybox3/jquery.fancybox.css" rel="stylesheet" type="text/css" media="screen"/>
+    <link href="style/font/fontawesome5/css/all.css" rel="stylesheet" type="text/css" />
+    <link href="style/screen.css" rel="stylesheet" type="text/css" />
+    <link href="js/chosen/chosen.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/jquery-migrate.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="js/slick/slick.js"></script>
+    <script type="text/javascript" src="js/menumobile/menumobile.js"></script>
+    <script type="text/javascript" src="js/datepicker/datepicker.js"></script>
+    <script type="text/javascript" src="js/fancybox3/jquery.fancybox.js"></script>
+    <script type="text/javascript" src="js/core.js"></script>
+    <script type="text/javascript" src="js/style.js"></script>
+    <script type="text/javascript" src="js/chosen/chosen.jquery.js"></script>
+    <script type="text/javascript" src="js/mnfixed/mnfixed.js"></script>
+    <!--===MODULE PAGE==-->
+    <!-- <link href="js/skitter/skitter.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/skitter/jquery.skitter.js"></script> -->
+    <link href="style/main.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/main/main.js"></script>
+    
+    <!--===MODULE PAGE==-->
+    <!--===LAZYLOADING===-->
+    <script type="text/javascript" src="js/my_effect_scroll/my_effect_scroll.js"></script>
+    <link href="style/animate.css" rel="stylesheet" type="text/css" />
+    <!--===LAZYLOADING===-->
+</head>
+<body >
+    <div id="vnt-wrapper">
+        <div id="vnt-container">
+            <!--==BEGIN - BANNER==-->
+            <div id="vnt-banner">
+                <div class="vbanner pcbanner hidden-xs">
+                    <img src="images/bantop.jpg" alt="">
+                </div>
+                <div class="vbanner mbbanner hidden-sm hidden-md hidden-lg">
+                    <img src="images/bantop1.jpg" alt="">
+                </div>
+            </div>
+            <!--==END - BANNER==-->
+            <div id="vnt-ponfixed">
+                <!--==BEGIN - HEADER==-->
+                <div id="vnt-header">
+                    <div class="vntheader">
+                        <div class="wrapping">
+                            <div class="vhheader">
+                                <div class="hdgrip">
+                                    <div class="mcol">
+                                        <div class="tpmnmobihd hidden-md hidden-lg">
+                                            <div class="menu_mobile">
+                                                <div class="icon_menu">
+                                                    <span class="style_icon"></span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="hcol">
+                                        <div class="hptoolhead">
+                                            <div class="grtool">
+                                                <div class="tmcol hidden-xs hidden-sm">
+                                                    <div class="tpsubmnhead vleft">
+                                                        <ul>
+                                                            <li class="current"><a href="index.html">Home</a></li>
+                                                            <li><a href="2_dan_on_canada_about_01.html">About Us</a></li>
+                                                            <li><a href="3_dan_on_canada_product_01.html">Products</a>
+                                                                <ul>
+                                                                    <li><a href=""><span>Dan-D Pak</span></a>
+                                                                        <ul>
+                                                                            <li><a href="">Cereals</a></li>
+                                                                            <li><a href="">Nuts</a></li>
+                                                                            <li><a href="">Fruits</a></li>
+                                                                            <li><a href="">Mixes</a></li>
+                                                                            <li><a href="">Snacks</a></li>
+                                                                        </ul>
+                                                                    </li>
+                                                                    <li><a href="">Dan-D Bulk</a></li>
+                                                                    <li><a href="">Dan-D Organic</a></li>
+                                                                </ul>
+                                                            </li>
+                                                            <li><a href="4_dan_on_canada_recipes_01.html">Recipes</a></li> 
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                                <div class="thcol">
+                                                    <div class="tplogohead">
+                                                        <h2><a href="index.html"><img src="images/logo.png" alt=""></a></h2>
+                                                    </div>
+                                                </div>
+                                                <div class="tmcol hidden-xs hidden-sm">
+                                                    <div class="tpsubmnhead vright">
+                                                        <ul>
+                                                            <li><a href="5_dan_on_canada_locations_01.html">Locations</a></li>
+                                                            <li><a href="6_dan_on_canada_esg_01.html">ESG</a></li>
+                                                            <li><a href="7_dan_on_canada_investor-relation_01.html">Investor Relation</a></li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="mcol">
+                                        <div class="tplanghead">
+                                            <div class="lhtitle">
+                                                <div class="tticon">
+                                                    <img src="images/flag-en.svg" alt="">
+                                                </div>
+                                                <div class="ttdecs">
+                                                    EN
+                                                </div>
+                                            </div>
+                                            <div class="lhconts">
+                                                <ul>
+                                                    <li><a href=""><img src="images/flag-vn.svg" alt=""><span>Việt nam</span></a></li>
+                                                    <li><a href=""><img src="images/flag-en.svg" alt=""><span>English</span></a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--==END - HEADER==-->
+                <!--==BEGIN - CONTENT==-->
+                <div id="vnt-content">
+                    <!-- boxhome -->
+                    <div class="boxhome">
+                        <div class="bannerhome">
+                            <!-- banner has video -->
+                            <div class="slbannerhh vhslickload vhbtnslick">
+                                <div class="item">
+                                    <div class="banvdimg">
+                                        <div class="bg" style="background-image: url(images/main/banner.jpg)">
+                                            <img src="images/main/banner.jpg" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="banvdimg">
+                                        <div class="bg" style="background-image: url(images/main/banner.jpg)">
+                                            <img src="images/main/banner.jpg" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="banvdimg">
+                                        <div class="bg" style="background-image: url(images/main/banner.jpg)">
+                                            <img src="images/main/banner.jpg" alt="">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="item">
+                                    <div class="banvdimg">
+                                        <video class="ssvideo" id="videoPlay" muted="" playsinline="" autoplay>
+                                            <source src="images/video.mp4" type="video/mp4">
+                                        </video>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- banner no video -->
+                            <!-- <div class="slbannervd" style=" ">
+                                <div class="skitter-large-box">
+                                    <div class="skitter skitter-large skitter-clean">
+                                        <ul>
+                                            <li>
+                                                <a href="">
+                                                    <img src="images/main/banner.jpg" class="random" />
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="">
+                                                    <img src="images/main/banner.jpg" class="random" />
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="">
+                                                    <img src="images/main/banner.jpg" class="random" />
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="">
+                                                    <img src="images/main/banner.jpg" class="random" />
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div> -->
+                        </div>
+                        <script>
+                            setlazy($(".bannerhome"),'fadeIn','0.01');
+                        </script>
+                    </div>
+                    <!-- boxhome -->
+                    <div class="boxhome">
+                        <div class="abouthome">
+                            <div class="abdecss">
+                                <div class="wrapping">
+                                    <div class="dsinner">
+                                        <div class="dstitle">
+                                            <h2>About Us</h2>
+                                        </div>
+                                        <div class="dstends">
+                                            Originally established in March 1989 in Richmond, BC, Canada, Dan On & Associates Ltd., now operating as Dan-D Foods Group Global, has undergone a transformative journey.
+                                        </div>
+                                        <div class="dsviews">
+                                            <div class="viewall">
+                                                <a href="2_dan_on_canada_about_01.html">
+                                                    <span>Find out more</span>
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="abthumb">
+                                <img class="hidden-xs" src="images/main/aboutpc.jpg" alt="">
+                                <img class="hidden-sm hidden-md hidden-lg" src="images/main/aboutmb.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <!-- boxhome -->
+                    <div class="boxhome">
+                        <div class="sliderhome">
+                            <div class="slsliderhh vhslickload vhdots vhdotsab">
+                                <div class="colsl">
+                                    <div class="itsliderhh">
+                                        <img src="images/main/slider.jpg" alt="">
+                                    </div>
+                                </div>
+                                <div class="colsl">
+                                    <div class="itsliderhh">
+                                        <img src="images/main/slider.jpg" alt="">
+                                    </div>
+                                </div>
+                                <div class="colsl">
+                                    <div class="itsliderhh">
+                                        <img src="images/main/slider.jpg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- boxhome -->
+                    <div class="boxhome">
+                        <div class="boxallhome">
+                            <div class="wrapping">
+                                <!-- boxhome -->
+                                <div class="recipeshome">
+                                    <div class="hprecipeshh">
+                                        <div class="tprecipesha">
+                                            <div class="hatitle">
+                                                <h2>Recipes</h2>
+                                            </div>
+                                            <div class="haconts">
+                                                <div class="itrecipesha">
+                                                    <div class="hagrip">
+                                                        <div class="lcol">
+                                                            <div class="decss">
+                                                                <div class="dstitle">
+                                                                    <h3><a href="">Black Bean Mango Salsa</a></h3>
+                                                                </div>
+                                                                <div class="dsconts">
+                                                                    Yield: 4 cups Ingredients: 2 cups DDP black beans, pre-soak, cook and rinsed 1 medium red onion, diced 1 medium yellow bell pepper, diced 1
+                                                                </div>
+                                                                <div class="dsviews">
+                                                                    <div class="viewall">
+                                                                        <a href="">
+                                                                            <span>Read more</span>
+                                                                        </a>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div class="rcol">
+                                                            <div class="thumb">
+                                                                <a href="">
+                                                                    <img src="images/main/rec1.jpg" alt="">
+                                                                </a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="tprecipeshb">
+                                            <div class="hbgrip">
+                                                <div class="bcol">
+                                                    <div class="itrecipeshb">
+                                                        <div class="thumb">
+                                                            <a class="vhthumbzoom vhthumb-65 vhthumb-full" href="">
+                                                                <img src="images/main/rec2.jpg" alt="">
+                                                            </a>
+                                                        </div>
+                                                        <div class="decss">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Basmati Rice, Taste of India Dish </a></h3>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="bcol">
+                                                    <div class="itrecipeshb">
+                                                        <div class="thumb">
+                                                            <a class="vhthumbzoom vhthumb-65 vhthumb-full" href="">
+                                                                <img src="images/main/rec2.jpg" alt="">
+                                                            </a>
+                                                        </div>
+                                                        <div class="decss">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Raw Almond Citrus Salad with Prosciutto </a></h3>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="bcol">
+                                                    <div class="itrecipeshb">
+                                                        <div class="thumb">
+                                                            <a class="vhthumbzoom vhthumb-65 vhthumb-full" href="">
+                                                                <img src="images/main/rec3.jpg" alt="">
+                                                            </a>
+                                                        </div>
+                                                        <div class="decss">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Thai Green Curry Chicken </a></h3>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="bcol">
+                                                    <div class="itrecipeshb">
+                                                        <div class="thumb">
+                                                            <a class="vhthumbzoom vhthumb-65 vhthumb-full" href="">
+                                                                <img src="images/main/rec4.jpg" alt="">
+                                                            </a>
+                                                        </div>
+                                                        <div class="decss">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Basmati Rice, Taste of India Dish </a></h3>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- boxhome -->
+                                <div class="infosmshome">
+                                    <div class="hpinfosmshh">
+                                        <div class="itinfosmshh">
+                                            <div class="hhgrip">
+                                                <div class="mcol">
+                                                    <div class="thumb">
+                                                        <img src="images/main/soc1.png" alt="">
+                                                    </div>
+                                                </div>
+                                                <div class="hcol">
+                                                    <div class="decss">
+                                                        <div class="dswrap">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Social Responsibility</a></h3>
+                                                            </div>
+                                                            <div class="dsconts">
+                                                                In addition to harnessing renewable resources and implementing rainwater capture systems for recycling, as well as practicing water conservation within our factories, we are deeply committed to giving back to the communities we serve through the Dan On Charitable Foundation. The foundation extends its support to various causes, including sponsoring and assisting orphanages, providing aid to a school dedicated to minority children, and contributing to the Smiles for Kids Cleft Centre in Vietnam.
+                                                            </div>
+                                                            <div class="dsviews">
+                                                                <div class="viewall">
+                                                                    <a href="">
+                                                                        <span>Read more </span>
+                                                                    </a>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="itinfosmshh vchange">
+                                            <div class="hhgrip">
+                                                <div class="mcol">
+                                                    <div class="thumb">
+                                                        <img src="images/main/soc2.jpg" alt="">
+                                                    </div>
+                                                </div>
+                                                <div class="hcol">
+                                                    <div class="decss">
+                                                        <div class="dswrap">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Factory Tour</a></h3>
+                                                            </div>
+                                                            <div class="dsconts">
+                                                                <p>Welcome to an exclusive behind-the-scenes glimpse into the heart of innovation and industry! Today, we invite you to embark on a captivating journey through our state-of-the-art factory, where cutting-edge technology, precision engineering, and dedicated craftsmanship converge to create the products that shape our world.</p>
+                                                                <p>As we open the doors to our facility, you’ll step into a world of ingenuity and manufacturing excellence. Our factory is more than just a place of production; it’s a testament to human ingenuity, teamwork, and the pursuit of perfection.</p>
+                                                            </div>
+                                                            <div class="dsviews">
+                                                                <div class="viewall">
+                                                                    <a href="">
+                                                                        <span>Join us</span>
+                                                                    </a>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- boxhome -->
+                                <div class="certicihome">
+                                    <div class="vnttitle vcenter">
+                                        <h2>Certicifate</h2>
+                                    </div>
+                                    <div class="vntconts">
+                                        <div class="hpcerticihh">
+                                            <div class="slcerticihh vhslickload vhbtnslick vhbtnslickam vhslick-lg-17 vhslick-sm-10 vhslick-xs-5">
+                                                <div class="colsl">
+                                                    <div class="itcerticihh">
+                                                        <a href="">
+                                                            <img src="images/main/ces1.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcerticihh">
+                                                        <a href="">
+                                                            <img src="images/main/ces2.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcerticihh">
+                                                        <a href="">
+                                                            <img src="images/main/ces3.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcerticihh">
+                                                        <a href="">
+                                                            <img src="images/main/ces4.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcerticihh">
+                                                        <a href="">
+                                                            <img src="images/main/ces5.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcerticihh">
+                                                        <a href="">
+                                                            <img src="images/main/ces6.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcerticihh">
+                                                        <a href="">
+                                                            <img src="images/main/ces7.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcerticihh">
+                                                        <a href="">
+                                                            <img src="images/main/ces3.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcerticihh">
+                                                        <a href="">
+                                                            <img src="images/main/ces4.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- boxhome -->
+                                <div class="cataloghome">
+                                    <div class="vnttitle vcenter">
+                                        <h2>Catalogues</h2>
+                                    </div>
+                                    <div class="vntconts">
+                                        <div class="hpcataloghh">
+                                            <div class="slcataloghh vhbtnslick vhbtnslickam vhslickload vhslick-lg-15 vhslick-sm-10">
+                                                <div class="colsl">
+                                                    <div class="itcataloghh">
+                                                        <div class="thumb">
+                                                            <a class="vhthumbzoom vhthumb-full" href="">
+                                                                <img src="images/main/cat1.jpg" alt="">
+                                                            </a>
+                                                        </div>
+                                                        <div class="decss">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Dan-D Foods Catalogue 2023</a></h3>
+                                                            </div>
+                                                            <div class="dsviews">
+                                                                <div class="viewall vcenter">
+                                                                    <a href="">Download PDF</a>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcataloghh">
+                                                        <div class="thumb">
+                                                            <a class="vhthumbzoom vhthumb-full" href="">
+                                                                <img src="images/main/cat2.jpg" alt="">
+                                                            </a>
+                                                        </div>
+                                                        <div class="decss">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Dan-D Foods Catalogue 2023</a></h3>
+                                                            </div>
+                                                            <div class="dsviews">
+                                                                <div class="viewall vcenter">
+                                                                    <a href="">Download PDF</a>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcataloghh">
+                                                        <div class="thumb">
+                                                            <a class="vhthumbzoom vhthumb-full" href="">
+                                                                <img src="images/main/cat3.jpg" alt="">
+                                                            </a>
+                                                        </div>
+                                                        <div class="decss">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Dan-D Foods Catalogue 2023</a></h3>
+                                                            </div>
+                                                            <div class="dsviews">
+                                                                <div class="viewall vcenter">
+                                                                    <a href="">Download PDF</a>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcataloghh">
+                                                        <div class="thumb">
+                                                            <a class="vhthumbzoom vhthumb-full" href="">
+                                                                <img src="images/main/cat4.jpg" alt="">
+                                                            </a>
+                                                        </div>
+                                                        <div class="decss">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Dan-D Foods Catalogue 2023</a></h3>
+                                                            </div>
+                                                            <div class="dsviews">
+                                                                <div class="viewall vcenter">
+                                                                    <a href="">Download PDF</a>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="colsl">
+                                                    <div class="itcataloghh">
+                                                        <div class="thumb">
+                                                            <a class="vhthumbzoom vhthumb-full" href="">
+                                                                <img src="images/main/cat3.jpg" alt="">
+                                                            </a>
+                                                        </div>
+                                                        <div class="decss">
+                                                            <div class="dstitle">
+                                                                <h3><a href="">Dan-D Foods Catalogue 2023</a></h3>
+                                                            </div>
+                                                            <div class="dsviews">
+                                                                <div class="viewall vcenter">
+                                                                    <a href="">Download PDF</a>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--==END - CONTENT==-->
+                <!--==BEGIN - FOOTER==-->
+                <div id="vnt-footer">
+                    <div class="vntfooter">
+                        <div class="wrapping">
+                            <div class="vhfooter">
+                                <div class="grfoot">
+                                    <div class="mcol">
+                                        <div class="tplogofoot">
+                                            <h2><a href="index.html"><img src="images/logoft.png" alt=""></a></h2>
+                                        </div>
+                                        <div class="tpcopyfoot hidden-xs hidden-sm">
+                                            <div class="copy">
+                                                Copyright © 2023 Dan-D Foods Ltd.
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="hcol">
+                                        <div class="tplinkfoot">
+                                            <div class="lktitle">
+                                                <h3>Global Company</h3>
+                                            </div>
+                                            <div class="lkconts">
+                                                <ul>
+                                                    <li><a href="">Dan - D Foods ( Vancouver)</a></li>
+                                                    <li><a href="">Dan - D - Pak (Qingdao)</a></li>
+                                                    <li><a href="">Dan - D Foods (Toronto)</a></li>
+                                                    <li><a href="">Dan - D Foods (Hong Kong)</a></li>
+                                                    <li><a href="">Dan - D - Pak (USA)</a></li>
+                                                    <li><a href="">DAN - D Foods (Thailand)</a></li>
+                                                    <li><a href="">Dan D Pak Co., Ltd (Taiwan)</a></li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="bcol">
+                                        <div class="tpformfoot">
+                                            <div class="frtitle">
+                                                <h3>Sign up for</h3>
+                                            </div>
+                                            <div class="frnotes">Get new information and incentives from us </div>
+                                            <div class="frconts">
+                                                <form action="">
+                                                    <div class="ctponsi">
+                                                        <input type="text" name="" id="" placeholder="Email">
+                                                        <button><i class="far fa-envelope"></i></button>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                        <div class="tpsocifoot">
+                                            <ul>
+                                                <li><a href=""><img src="images/isoc1.png" alt=""></a></li>
+                                                <li><a href=""><img src="images/isoc2.png" alt=""></a></li>
+                                                <li><a href=""><img src="images/isoc3.png" alt=""></a></li>
+                                                <li><a href=""><img src="images/isoc4.png" alt=""></a></li>
+                                            </ul>
+                                        </div>
+                                        <div class="tpcopyfoot hidden-md hidden-lg">
+                                            <div class="copy">
+                                                Copyright © 2023 Dan-D Foods Ltd.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--==END - FOOTER==-->
+            </div>
+        </div>
+    </div>
+    <!--==BEGIN MENUMB==-->
+    <div class="menu_mobile">
+        <div class="divmm">
+            <div class="mmContent">
+                <div class="mmMenu">
+                    <ul class="mmMain">
+                        <li class="current"><a href="index.html">Home</a></li>
+                        <li><a href="2_dan_on_canada_about_01.html">About Us </a></li>
+                        <li><a href="3_dan_on_canada_product_01.html">Products </a>
+                            <ul>
+                                <li><a href=""><span>Dan-D Pak</span></a>
+                                    <ul>
+                                        <li><a href="">Cereals</a></li>
+                                        <li><a href="">Nuts</a></li>
+                                        <li><a href="">Fruits</a></li>
+                                        <li><a href="">Mixes</a></li>
+                                        <li><a href="">Snacks</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="">Dan-D Bulk</a></li>
+                                <li><a href="">Dan-D Organic</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="4_dan_on_canada_recipes_01.html">Recipes</a></li>
+                        <li><a href="5_dan_on_canada_locations_01.html">Locations</a></li>
+                        <li><a href="6_dan_on_canada_esg_01.html">ESG</a></li>
+                        <li><a href="7_dan_on_canada_investor-relation_01.html">Investor Relation</a></li>
+                    </ul>
+                </div>
+                <div class="close-mmenu">
+                    <span></span>
+                </div>
+            </div>
+            <div class="divmmbg"></div>
+        </div>
+    </div>
+    <!--==BEGIN MENUMB==-->
+    <div class="vnt-tool">
+        <div id="vnt-menu-fixed" >
+            <ul>
+                <li class="fxmaps">
+                    <a href=""><i class="fa fa-map-marker-alt"></i></a>
+                    <span><a href="">Liên hệ</a></span>
+                </li>
+
+                <li class="fxtop go_top">
+                    <a href="javascript:void(0)" onclick="jQuery('html,body').animate({scrollTop: 0},1000);"><i class="fa fa-angle-up"></i></a>
+                    <span>Đi lên trên</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

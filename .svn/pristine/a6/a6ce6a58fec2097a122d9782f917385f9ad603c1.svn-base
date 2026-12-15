@@ -1,0 +1,231 @@
+/* <=== hpesginfmm ===> */
+.hpesginfmm{
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #d6d9dd;
+}
+.hpesginfmm .mmgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -13px;
+}
+.hpesginfmm .mmgrip > div{
+    padding: 0 13px;
+}
+.hpesginfmm .mmgrip .lcol{
+    width: 58.195%;
+}
+.hpesginfmm .mmgrip .rcol{
+    width: calc(100% - 58.195%);
+}
+.itesginfma{
+    position: relative;
+}
+.itesginfma .decss{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+    padding: 20px 25px;
+    background-color: rgba(255, 255, 255, 0.8);
+    pointer-events: none;
+}
+.itesginfma .dsdates{
+    margin-bottom: 5px;
+}
+.itesginfma .dstitle{
+    margin-bottom: 10px;
+}
+.itesginfma .dstitle, .itesginfma .dstitle h3{
+    font-size: 25px;
+    line-height: 35px;
+    font-weight: 600;
+}
+.itesginfma .dsconts{
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: 300;
+    max-height: 52px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+.tpesginfmb .mbrow{
+    margin-bottom: 22px;
+}
+.tpesginfmb .mbrow:last-child{
+    margin-bottom: 0;
+}
+.itesginfmb .mbgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -11px;
+}
+.itesginfmb .mbgrip > div{
+    padding: 0 11px;
+}
+.itesginfmb .mbgrip .mcol{
+    width: 44.76%;
+}
+.itesginfmb .mbgrip .hcol{
+    width: calc(100%  - 44.76%);
+}
+.itesginfmb .dsdates{
+    margin-bottom: 12px;
+}
+.itesginfmb .dstitle{
+    margin-bottom: 15px;
+}
+.itesginfmb .dstitle, .itesginfmb .dstitle h3{
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 600;
+}
+.itesginfmb .dstitle a{
+    max-height: 52px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+/* <=== hpesginfmm ===> */
+
+/* <=== hpesginfhh ===> */
+.hpesginfhh .hhlist{
+    margin-bottom: 10px;
+}
+.hpesginfhh .hhgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+.hpesginfhh .hhgrip > div{
+    padding: 0 15px;
+    width: 25%;
+    margin-bottom: 35px;
+}
+.itesginfhh .thumb{
+    margin-bottom: 15px;
+}
+.itesginfhh .dsdates{
+    margin-bottom: 5px;
+}
+.itesginfhh .dstitle{
+    margin-bottom: 15px;
+}
+.itesginfhh .dstitle, .itesginfhh .dstitle h3{
+    font-size: 18px;
+    line-height: 27px;
+    font-weight: 600;
+}
+.itesginfhh .dstitle a{
+    max-height: 54px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+/* <=== hpesginfhh ===> */
+
+@media all and (max-width: 1200px){
+
+}
+@media all and (max-width: 991px){
+    /* <=== hpesginfmm ===> */
+    .hpesginfmm {
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+    .hpesginfmm .mmgrip .lcol{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .hpesginfmm .mmgrip .rcol{
+        width: 100%;
+    }
+
+    /* <=== hpesginfmm ===> */
+
+    /* <=== hpesginfhh ===> */
+    .hpesginfhh .hhgrip{
+        margin: 0 -10px;
+    }
+    .hpesginfhh .hhgrip > div{
+        width: 33.333%;
+        padding: 0 10px;
+        margin-bottom: 20px;
+    }
+    .itesginfhh .dsdates{
+        font-size: 13px;
+        line-height: 20px;
+    }
+    .itesginfhh .dstitle{
+        margin-bottom: 0;
+    }
+    .itesginfhh .dstitle, .itesginfhh .dstitle h3{
+        font-size: 15px;
+        line-height: 20px;
+    }
+    .itesginfhh .dstitle a{
+        max-height: 60px;
+        -webkit-line-clamp: 3;
+    }
+    .itesginfhh .dsreads{
+        display: none;
+    }
+    /* <=== hpesginfhh ===> */
+}
+@media all and (max-width: 767px){
+    /* <=== hpesginfmm ===> */
+    .itesginfma .decss{
+        padding: 14px 16px;
+    }
+    .itesginfma .dsdates{
+        font-size: 13px;
+    }
+    .itesginfma .dstitle{
+        margin-bottom: 0;
+    }
+    .itesginfma .dstitle, .itesginfma .dstitle h3{
+        font-size: 18px;
+        line-height: 27px;
+    }
+    .itesginfma .dsconts{
+        display: none;
+    }
+    .itesginfmb .dsdates{
+        margin-bottom: 5px;
+    }
+    .itesginfmb .dstitle{
+        margin-bottom: 0;
+    }
+    .itesginfmb .dsreads{
+        display: none;
+    }
+    .itesginfmb .mbgrip{
+        margin: 0 -8px;
+    }
+    .itesginfmb .mbgrip > div{
+        padding: 0 8px;
+    }
+    .itesginfmb .dstitle, .itesginfmb .dstitle h3{
+        font-size: 16px;
+        line-height: 22px;
+    }
+    .itesginfmb .dstitle a{
+        max-height: 66px;
+        -webkit-line-clamp: 3;
+    }
+    /* <=== hpesginfmm ===> */
+
+    /* <=== hpesginfhh ===> */
+    .hpesginfhh .hhgrip > div{
+        width: 50%;
+    }
+    /* <=== hpesginfhh ===> */
+}

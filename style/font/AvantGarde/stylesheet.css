@@ -1,0 +1,24 @@
+@font-face {
+    font-family: 'AvantGarde';
+    src: url('AvantGarde.eot');
+    src: url('AvantGarde.eot?#iefix') format('embedded-opentype'),
+        url('AvantGarde.woff2') format('woff2'),
+        url('AvantGarde.woff') format('woff'),
+        url('AvantGarde.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'AvantGarde-Demi';
+    src: url('AvantGarde-Demi.eot');
+    src: url('AvantGarde-Demi.eot?#iefix') format('embedded-opentype'),
+        url('AvantGarde-Demi.woff2') format('woff2'),
+        url('AvantGarde-Demi.woff') format('woff'),
+        url('AvantGarde-Demi.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+

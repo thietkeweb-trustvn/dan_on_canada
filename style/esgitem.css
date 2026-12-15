@@ -1,0 +1,206 @@
+/* ===== Lưới KPI ===== */
+.kpigrid {
+    display: flex;
+    flex-wrap: wrap;
+    background: #fff;
+    border: 1px solid #dde2ea;
+}
+.itesgindcc {
+    width: 25%;
+    padding: 28px 28px 35px;
+    position: relative;
+    cursor: pointer;
+    border-right: 1px solid #dde2ea;
+    transition: background 0.2s;
+    outline: none;
+    display: flex;
+    flex-direction: column;
+}
+.itesgindcc:nth-of-type(4n) {
+    border-right: 0;
+}
+.itesgindcc:hover,
+.itesgindcc:focus-visible {
+    background: #fafbfc;
+}
+.itesgindcc.active {
+    background: #f4f5f8;
+}
+.itesgindcc.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 5px;
+    background: #ffe500;
+}
+.kpi-cat {
+    margin-bottom: 18px;
+}
+.kpi-cat span {
+    display: inline-block;
+    color: #d6382d;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #ffe500;
+}
+.kpi-num {
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    margin-bottom: 10px;
+}
+.kpi-desc {
+    font-size: 16px;
+    line-height: 25px;
+    margin-bottom: 8px;
+}
+.kpi-note {
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 18px;
+}
+.kpi-btn {
+    margin-top: auto;
+    color: #d6382d;
+    font-size: 14px;
+    font-weight: 700;
+}
+.kpi-btn::after {
+    content: "";
+    display: inline-block;
+    margin-left: 6px;
+    vertical-align: middle;
+    border-left: 5px solid currentColor;
+    border-top: 4px solid transparent;
+    border-bottom: 4px solid transparent;
+    transition: transform 0.2s;
+}
+.itesgindcc.active .kpi-btn::after {
+    transform: rotate(-90deg);
+}
+.kpi-detail {
+    display: none;
+}
+
+/* ===== Khung đen ===== */
+.kpipanel {
+    width: 100%;
+    background: #111;
+    color: #fff;
+    display: none;
+}
+.kpipanel-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 40px 50px;
+    padding: 28px 28px 40px;
+}
+.kp-label {
+    color: #ffe500;
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+    margin-bottom: 12px;
+}
+.kp-title {
+    font-size: 25px;
+    line-height: 35px;
+    font-weight: 400;
+    margin-bottom: 14px;
+}
+.kp-col p {
+    font-size: 14px;
+    line-height: 22px;
+    margin: 0 0 10px;
+    color: #fff;
+}
+.kp-col strong {
+    color: #fff;
+}
+.kp-list,
+.kp-links {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+.kp-list li {
+    font-size: 14px;
+    line-height: 1.55;
+    padding: 8px 0;
+    border-bottom: 1px solid #333;
+}
+.kp-list li:first-child {
+    padding-top: 0;
+}
+.kp-list li:last-child {
+    /* border-bottom: 0; */
+}
+.kp-links li {
+    margin-bottom: 10px;
+}
+.kp-links a {
+    color: #fff;
+    font-size: 13px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.kp-links a:hover {
+    color: #ffe500;
+}
+
+/* ===== Mobile: 2 ô / hàng ===== */
+@media (max-width: 991px) {
+    .wrap {
+        padding: 20px 12px;
+    }
+    .itesgindcc {
+        width: 50%;
+        padding: 16px 14px;
+        border-top: 1px solid #dde2ea;
+    }
+    .itesgindcc:nth-child(1), .itesgindcc:nth-child(2){
+        border-top: none;
+    }
+    .itesgindcc:nth-of-type(4n) {
+        border-right: 1px solid #eceef1;
+    }
+    .itesgindcc:nth-of-type(2n) {
+        border-right: 0;
+    }
+    .kpi-cat {
+        margin-bottom: 12px;
+    }
+    .kpi-num {
+        font-size: 35px;
+        margin-bottom: 6px;
+    }
+    .kpi-desc {
+        font-size: 14px;
+    }
+    .kpi-note {
+        margin-bottom: 12px;
+    }
+    .kpipanel-inner {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 22px 16px;
+    }
+    .kp-label{
+        margin-bottom: 5px;
+    }
+    .kp-title {
+        font-size: 22px;
+        margin-bottom: 5px;
+    }
+    .kp-col p{
+        margin-bottom: 0;
+    }
+}

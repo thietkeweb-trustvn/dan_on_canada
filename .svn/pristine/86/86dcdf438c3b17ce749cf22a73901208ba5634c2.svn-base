@@ -1,0 +1,1094 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:fb="http://www.facebook.com/2008/fbml">
+<head>
+    <meta name="viewport" content="width=device-width, maximum-scale=2.0, user-scalable=yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Trang chủ</title> 
+    <!-- DÙNG CHUNG CHO TÒAN SITE -->
+    <link href="js/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="js/slick/slick.css" rel="stylesheet" type="text/css" />
+    <link href="js/menumobile/menumobile.css" rel="stylesheet" type="text/css" />
+    <link href="js/datepicker/datepicker.css" rel="stylesheet" type="text/css" />
+    <link href="js/fancybox3/jquery.fancybox.css" rel="stylesheet" type="text/css" media="screen"/>
+    <link href="style/font/fontawesome5/css/all.css" rel="stylesheet" type="text/css" />
+    <link href="style/screen.css" rel="stylesheet" type="text/css" />
+    <link href="js/chosen/chosen.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/jquery-migrate.min.js"></script>
+    <script type="text/javascript" src="js/bootstrap/js/bootstrap.min.js"></script>
+    <script type="text/javascript" src="js/slick/slick.js"></script>
+    <script type="text/javascript" src="js/menumobile/menumobile.js"></script>
+    <script type="text/javascript" src="js/datepicker/datepicker.js"></script>
+    <script type="text/javascript" src="js/fancybox3/jquery.fancybox.js"></script>
+    <script type="text/javascript" src="js/core.js"></script>
+    <script type="text/javascript" src="js/style.js"></script>
+    <script type="text/javascript" src="js/chosen/chosen.jquery.js"></script>
+    <script type="text/javascript" src="js/mnfixed/mnfixed.js"></script>
+    <!--===MODULE PAGE==-->
+    <link rel="stylesheet" type="text/css" href="js/tooltipster-master/dist/css/tooltipster.bundle.min.css" />
+    <link rel="stylesheet" type="text/css" href="js/tooltipster-master/dist/css/tooltipster-follower.min.css" />
+    <script type="text/javascript" src="js/tooltipster-master/dist/js/tooltipster.bundle.min.js"></script>
+    <script type="text/javascript" src="js/tooltipster-master/dist/js/tooltipster-follower.min.js"></script>
+    <link href="style/product.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="js/product/product.js"></script>
+    <!--===MODULE PAGE==-->
+    <!--===LAZYLOADING===-->
+    <script type="text/javascript" src="js/my_effect_scroll/my_effect_scroll.js"></script>
+    <link href="style/animate.css" rel="stylesheet" type="text/css" />
+    <!--===LAZYLOADING===-->
+</head>
+<body >
+    <div id="vnt-wrapper">
+        <div id="vnt-container">
+            <!--==BEGIN - HEADER==-->
+            <div id="vnt-header" class="vnobanner">
+                <div class="vntheader">
+                    <div class="wrapping">
+                        <div class="vhheader">
+                            <div class="hdgrip">
+                                <div class="mcol">
+                                    <div class="tpmnmobihd hidden-md hidden-lg">
+                                        <div class="menu_mobile">
+                                            <div class="icon_menu">
+                                                <span class="style_icon"></span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="hcol">
+                                    <div class="hptoolhead">
+                                        <div class="grtool">
+                                            <div class="tmcol hidden-xs hidden-sm">
+                                                <div class="tpsubmnhead vleft">
+                                                    <ul>
+                                                        <li class=""><a href="index.html">Home</a></li>
+                                                        <li><a href="2_dan_on_canada_about_01.html">About Us</a></li>
+                                                        <li class="current"><a href="3_dan_on_canada_product_01.html">Products</a>
+                                                            <ul>
+                                                                <li><a href=""><span>Dan-D Pak</span></a>
+                                                                    <ul>
+                                                                        <li><a href="">Cereals</a></li>
+                                                                        <li><a href="">Nuts</a></li>
+                                                                        <li><a href="">Fruits</a></li>
+                                                                        <li><a href="">Mixes</a></li>
+                                                                        <li><a href="">Snacks</a></li>
+                                                                    </ul>
+                                                                </li>
+                                                                <li><a href="">Dan-D Bulk</a></li>
+                                                                <li><a href="">Dan-D Organic</a></li>
+                                                            </ul>
+                                                        </li>
+                                                        <li><a href="4_dan_on_canada_recipes_01.html">Recipes</a></li> 
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="thcol">
+                                                <div class="tplogohead">
+                                                    <h2><a href="index.html"><img src="images/logo.png" alt=""></a></h2>
+                                                </div>
+                                            </div>
+                                            <div class="tmcol hidden-xs hidden-sm">
+                                                <div class="tpsubmnhead vright">
+                                                    <ul>
+                                                        <li><a href="5_dan_on_canada_locations_01.html">Locations</a></li>
+                                                        <li><a href="6_dan_on_canada_esg_01.html">ESG</a></li>
+                                                        <li><a href="7_dan_on_canada_investor-relation_01.html">Investor Relation</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="mcol">
+                                    <div class="tplanghead">
+                                        <div class="lhtitle">
+                                            <div class="tticon">
+                                                <img src="images/flag-en.svg" alt="">
+                                            </div>
+                                            <div class="ttdecs">
+                                                EN
+                                            </div>
+                                        </div>
+                                        <div class="lhconts">
+                                            <ul>
+                                                <li><a href=""><img src="images/flag-vn.svg" alt=""><span>Việt nam</span></a></li>
+                                                <li><a href=""><img src="images/flag-en.svg" alt=""><span>English</span></a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--==END - HEADER==-->
+            <!--==BEGIN - CONTENT==-->
+            <div id="vnt-content">
+                <div class="gdcontent">
+                    <div class="vhproductpg vbgall">
+                        <div class="vhpadding-lg-top-45 vhpadding-lg-bottom-60 vhpadding-sm-top-25 vhpadding-sm-bottom-40">
+                            <div class="wrapper">
+                                <div class="vhdetailpg">
+                                    <div class="hpdetailpg">
+                                        <div class="mmgrip">
+                                            <div class="lcol">
+                                                <div class="tpdetailmm">
+                                                    <div class="tpdetailma">
+                                                        <div class="dstitle hidden-sm hidden-md hidden-lg">
+                                                            <h1>Cashew Salted 400g</h1>
+                                                        </div>
+                                                        <div class="dsmobis">
+                                                            <div class="magrip">
+                                                                <div class="mcol">
+                                                                    <div class="mathumb">
+                                                                        <div class="slthumbnav vhslickload">
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbnav">
+                                                                                    <a href="images/product/slider.jpg" data-fancybox="thumb">
+                                                                                        <img src="images/product/slider.jpg" alt="">
+                                                                                    </a>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbnav">
+                                                                                    <a href="images/product/slider.jpg" data-fancybox="thumb">
+                                                                                        <img src="images/product/slider.jpg" alt="">
+                                                                                    </a>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbnav">
+                                                                                    <a href="images/product/slider.jpg" data-fancybox="thumb">
+                                                                                        <img src="images/product/slider.jpg" alt="">
+                                                                                    </a>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbnav">
+                                                                                    <a href="images/product/slider.jpg" data-fancybox="thumb">
+                                                                                        <img src="images/product/slider.jpg" alt="">
+                                                                                    </a>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbnav">
+                                                                                    <a href="images/product/slider.jpg" data-fancybox="thumb">
+                                                                                        <img src="images/product/slider.jpg" alt="">
+                                                                                    </a>
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbnav">
+                                                                                    <a href="images/product/slider.jpg" data-fancybox="thumb">
+                                                                                        <img src="images/product/slider.jpg" alt="">
+                                                                                    </a>
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                        <div class="slthumbnfor vhbtnslick vhslickload">
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbfor">
+                                                                                    <img src="images/product/slider.jpg" alt="">
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbfor">
+                                                                                    <img src="images/product/slider.jpg" alt="">
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbfor">
+                                                                                    <img src="images/product/slider.jpg" alt="">
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbfor">
+                                                                                    <img src="images/product/slider.jpg" alt="">
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbfor">
+                                                                                    <img src="images/product/slider.jpg" alt="">
+                                                                                </div>
+                                                                            </div>
+                                                                            <div class="colsl">
+                                                                                <div class="itthumbfor">
+                                                                                    <img src="images/product/slider.jpg" alt="">
+                                                                                </div>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                                <div class="hcol">
+                                                                    <div class="madecss">
+                                                                        <div class="dstitle hidden-xs">
+                                                                            <h1>Cashew Salted 400g</h1>
+                                                                        </div>
+                                                                        <div class="dsconts">
+                                                                            Banking on the skills of our qualified team of professionals, we are instrumental in offering supreme quality range of Salted Cashew Nut.
+                                                                        </div>
+                                                                        <div class="dsinfos">
+                                                                            <ul>
+                                                                                <li>
+                                                                                    <div class="tm">Code</div>
+                                                                                    <div class="th">DDPK 091019</div>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="tm">Pack size </div>
+                                                                                    <div class="th">12/400g</div>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="tm">CBM</div>
+                                                                                    <div class="th">(360x285x165) mm</div>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="tm">N.W</div>
+                                                                                    <div class="th">4,8 kg</div>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="tm">G.W</div>
+                                                                                    <div class="th">5,2 kg</div>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="tm">FCL 20'</div>
+                                                                                    <div class="th">1340 carton</div>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="tm">FCL 40'</div>
+                                                                                    <div class="th">2680 carton</div>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="tm">UPC Each</div>
+                                                                                    <div class="th">8935090910798</div>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="tm">UPC Carton</div>
+                                                                                    <div class="th">18935090910795</div>
+                                                                                </li>
+                                                                                <li>
+                                                                                    <div class="tm">Ing</div>
+                                                                                    <div class="th">Cashews, Canola Oil, Salt.</div>
+                                                                                </li>
+                                                                            </ul>
+                                                                        </div>
+                                                                        <div class="dsshare">
+                                                                            <ul>
+                                                                                <li><a href=""><img src="images/product/ii1.png" alt=""></a></li>
+                                                                                <li><a href=""><img src="images/product/ii2.png" alt=""></a></li>
+                                                                                <li><a href=""><img src="images/product/ii3.png" alt=""></a></li>
+                                                                            </ul>
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="tpdetailhh hidden-md hidden-lg">
+                                                        <div class="tpdetailha">
+                                                            <div class="hatext">Evaluation:</div>
+                                                            <div class="hastar">
+                                                                <ul>
+                                                                    <li class="active"><i class="fa fa-star"></i></li>
+                                                                    <li class="active"><i class="fa fa-star"></i></li>
+                                                                    <li class="active"><i class="fa fa-star"></i></li>
+                                                                    <li class="active"><i class="fa fa-star"></i></li>
+                                                                    <li class="active"><i class="fa fa-star"></i></li>
+                                                                </ul>
+                                                            </div>
+                                                        </div>
+                                                        <div class="tpdetailhb">
+                                                            <div class="hbthumb">
+                                                                <img src="images/product/hbimg.jpg" alt="">
+                                                            </div>
+                                                            <div class="hbdecss">
+                                                                <ul>
+                                                                    <li class="fa-shield-alt">Products are guaranteed quality and origin</li>
+                                                                    <li class="fa-map-marker-alt">Commitment is always better at Dan On Foods</li>
+                                                                    <li class="fa-phone-alt">HOTLINE: <a href="">84.274.3830.388</a> (From 8 am - 9 pm all Sa, Su)</li>
+                                                                </ul>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="tpdetailmb">
+                                                        <div class="mbsubstab">
+                                                            <div class="sttitle hidden-md hidden-lg">Nutrition info</div>
+                                                            <div class="stconts">
+                                                                <ul>
+                                                                    <li class="active" data-target="vtab1"><a href="javascript:void(0)">Nutrition info</a></li>
+                                                                    <li data-target="vtab2"><a href="javascript:void(0)">PRODUCT DESCRIPTION</a></li>
+                                                                    <li data-target="vtab3"><a href="javascript:void(0)">INGREDIENT</a></li>             
+                                                                </ul>
+                                                            </div>
+                                                        </div>
+                                                        <div class="mbconttab">
+                                                            <div class="itconttab active" data-target="vtab1">
+                                                                <div class="vvgrip">
+                                                                    <div class="mcol">
+                                                                        <div class="box_nutri">
+                                                                            <div class="i-title">
+                                                                                <b>Nutrition Facts</b>
+                                                                                <b>Valeur nutrive</b>
+                                                                                <p>Per 1/3 cup (40g) / Par 1/3 tasse (40g)</p>
+                                                                            </div>
+                                                                            <div class="row_nutri">
+                                                                                <span><b>Amount</b>  </span>
+                                                                                <span>% Daily Value</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Teneur</b>  </span>
+                                                                                <span>% valeur quotidienne</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Calories / Calories 230</b>  </span>
+                                                                                <span></span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Fat / Lipides 19 g     </b> </span>
+                                                                                <span>29 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri">
+                                                                                <span class="padding">Saturated / Saturés 3.5 g    </span>
+                                                                                <span> 17 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span class="padding"> + Trans /trans 0 g  </span>
+                                                                                <span></span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Cholesterol / Cholestérol 0 mg</b>  </span>
+                                                                                <span></span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Sodium / Sodium 120 mg </b>  </span>
+                                                                                <span> 5 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Carbohydrate / Glucides 12 g</b>     </span>
+                                                                                <span>4 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span class="padding">Fibre / Fibres 1 g      </span>
+                                                                                <span>4 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span class="padding">    Sugars / Sugars 2 g </span>
+                                                                                <span></span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Protein / Protéines 7 g </b></span>
+                                                                                <span></span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span>Vitamin A / Vitamine A    </span>
+                                                                                <span>0 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span>Vitamin C / Vitamine C           </span>
+                                                                                <span>0 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span>Calcium / Calcium        </span>
+                                                                                <span>0 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri">
+                                                                                <span>Iron / Fer       </span>
+                                                                                <span>15 %</span>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="hcol">
+                                                                        <div class="the-content">
+                                                                            <img src="images/product/dt.jpg" alt="">
+                                                                        </div>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="itconttab" data-target="vtab2">
+                                                                <div class="vvgrip">
+                                                                    <div class="mcol">
+                                                                        <div class="box_nutri">
+                                                                            <div class="i-title">
+                                                                                <b>Nutrition Facts</b>
+                                                                                <b>Valeur nutrive</b>
+                                                                                <p>Per 1/3 cup (40g) / Par 1/3 tasse (40g)</p>
+                                                                            </div>
+                                                                            <div class="row_nutri">
+                                                                                <span><b>Amount</b>  </span>
+                                                                                <span>% Daily Value</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Teneur</b>  </span>
+                                                                                <span>% valeur quotidienne</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Calories / Calories 230</b>  </span>
+                                                                                <span></span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Fat / Lipides 19 g     </b> </span>
+                                                                                <span>29 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri">
+                                                                                <span class="padding">Saturated / Saturés 3.5 g    </span>
+                                                                                <span> 17 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span class="padding"> + Trans /trans 0 g  </span>
+                                                                                <span></span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Cholesterol / Cholestérol 0 mg</b>  </span>
+                                                                                <span></span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Sodium / Sodium 120 mg </b>  </span>
+                                                                                <span> 5 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Carbohydrate / Glucides 12 g</b>     </span>
+                                                                                <span>4 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span class="padding">Fibre / Fibres 1 g      </span>
+                                                                                <span>4 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span class="padding">    Sugars / Sugars 2 g </span>
+                                                                                <span></span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span><b>Protein / Protéines 7 g </b></span>
+                                                                                <span></span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span>Vitamin A / Vitamine A    </span>
+                                                                                <span>0 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span>Vitamin C / Vitamine C           </span>
+                                                                                <span>0 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri border_bottom">
+                                                                                <span>Calcium / Calcium        </span>
+                                                                                <span>0 %</span>
+                                                                            </div>
+                                                                            <div class="row_nutri">
+                                                                                <span>Iron / Fer       </span>
+                                                                                <span>15 %</span>
+                                                                            </div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="hcol">
+                                                                
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="itconttab" data-target="vtab3">
+                                                                <div class="the-content" style="text-align: center;">
+                                                                    <img src="images/product/dt1.png" alt="">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="tpdetailmc">
+                                                        <div class="tag">
+                                                            <span class="title">TAG: </span>
+                                                            <a href="#" title="quality">quality</a>
+                                                            <a href="#" title="warranty ">warranty </a>
+                                                        </div>
+                                                        <div class="like_share fix">
+                                                            <div class="like_facebook">
+                                                                <ul>
+                                                                    <li><a href="#"><img src="images/product/vv1.png"></a></li>
+                                                                    <li><a href="#"><img src="images/product/vv2.png"></a></li>
+                                                                    <li><a href="#"><img src="images/product/vv3.png"></a></li>
+                                                                    <li><a href="#"><img src="images/product/vv4.png"></a></li>
+                                                                </ul>
+                                                            </div>
+                                                            <div class="feedback hidden-xs hidden-sm">
+                                                                <ul>
+                                                                    <li class="link-print"><a href="#"> Print</a></li>
+                                                                </ul>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="rcol hidden-xs hidden-sm">
+                                                <div class="tpdetailhh">
+                                                    <div class="tpdetailha">
+                                                        <div class="hatext">Evaluation:</div>
+                                                        <div class="hastar">
+                                                            <ul>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                    <div class="tpdetailhb">
+                                                        <div class="hbthumb">
+                                                            <img src="images/product/hbimg.jpg" alt="">
+                                                        </div>
+                                                        <div class="hbdecss">
+                                                            <ul>
+                                                                <li class="fa-shield-alt">Products are guaranteed quality and origin</li>
+                                                                <li class="fa-map-marker-alt">Commitment is always better at Dan On Foods</li>
+                                                                <li class="fa-phone-alt">HOTLINE: <a href="">84.274.3830.388</a> (From 8 am - 9 pm all Sa, Su)</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="vhortherpg">
+                                    <div class="vnttitle vcenter vpage">
+                                        <h2>Related Products</h2>
+                                    </div>
+                                    <div class="vntconts">
+                                        <div class="slorther vhbtnslick vhbtnslickam vresam vhslickload vhslick-lg-15 vhslick-lg-10">
+                                            <div class="colsl tooltips tooltipstered" data-tooltip-content="#tooltip_content1">
+                                                <div class="itproductall">
+                                                    <div class="thumb">
+                                                        <a href="3_dan_on_canada_product_lv2_detail_01.html">
+                                                            <img src="images/product/hinh1.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                    <div class="decss">
+                                                        <div class="dsstars">
+                                                            <ul>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="dstitle">
+                                                            <h3><a href="3_dan_on_canada_product_lv2_detail_01.html">Cashews Salted Caramel 113g</a></h3>
+                                                        </div>
+                                                        <div class="dsinfos" style="display: none;">
+                                                            <span id="tooltip_content1" class="tooltip_content">
+                                                                <div class="title-sp">Cashews Salted Caramel 113g</div>
+                                                                <div class="content-sp">
+                                                                    <div class="spL">
+                                                                        <img src="images/product/hinh1.jpg" alt="" />
+                                                                    </div>
+                                                                    <div class="spR">
+                                                                        <div class="col-item">
+                                                                            <div class="colL">Code </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">Pack Size </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">CBM </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">N.W </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">G.W </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">FCL 20' </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">FCL 40' </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">UPC Each</div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">UPC Carton</div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="clear"></div>
+                                                                </div>
+                                                            </span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="colsl tooltips tooltipstered" data-tooltip-content="#tooltip_content2">
+                                                <div class="itproductall">
+                                                    <div class="thumb">
+                                                        <a href="3_dan_on_canada_product_lv2_detail_01.html">
+                                                            <img src="images/product/hinh2.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                    <div class="decss">
+                                                        <div class="dsstars">
+                                                            <ul>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="dstitle">
+                                                            <h3><a href="3_dan_on_canada_product_lv2_detail_01.html">Cashews Unsalted 85g</a></h3>
+                                                        </div>
+                                                        <div class="dsinfos" style="display: none;">
+                                                            <span id="tooltip_content2" class="tooltip_content">
+                                                                <div class="title-sp">Cashews Unsalted 85g</div>
+                                                                <div class="content-sp">
+                                                                    <div class="spL">
+                                                                        <img src="images/product/hinh2.jpg" alt="" />
+                                                                    </div>
+                                                                    <div class="spR">
+                                                                        <div class="col-item">
+                                                                            <div class="colL">Code </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">Pack Size </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">CBM </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">N.W </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">G.W </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">FCL 20' </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">FCL 40' </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">UPC Each</div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">UPC Carton</div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="clear"></div>
+                                                                </div>
+                                                            </span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="colsl tooltips tooltipstered" data-tooltip-content="#tooltip_content3">
+                                                <div class="itproductall">
+                                                    <div class="thumb">
+                                                        <a href="3_dan_on_canada_product_lv2_detail_01.html">
+                                                            <img src="images/product/hinh3.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                    <div class="decss">
+                                                        <div class="dsstars">
+                                                            <ul>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="dstitle">
+                                                            <h3><a href="3_dan_on_canada_product_lv2_detail_01.html">Cashews Raw 270g</a></h3>
+                                                        </div>
+                                                        <div class="dsinfos" style="display: none;">
+                                                            <span id="tooltip_content3" class="tooltip_content">
+                                                                <div class="title-sp">Cashews Raw 270g</div>
+                                                                <div class="content-sp">
+                                                                    <div class="spL">
+                                                                        <img src="images/product/hinh3.jpg" alt="" />
+                                                                    </div>
+                                                                    <div class="spR">
+                                                                        <div class="col-item">
+                                                                            <div class="colL">Code </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">Pack Size </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">CBM </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">N.W </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">G.W </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">FCL 20' </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">FCL 40' </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">UPC Each</div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">UPC Carton</div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="clear"></div>
+                                                                </div>
+                                                            </span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="colsl tooltips tooltipstered" data-tooltip-content="#tooltip_content4">
+                                                <div class="itproductall">
+                                                    <div class="thumb">
+                                                        <a href="3_dan_on_canada_product_lv2_detail_01.html">
+                                                            <img src="images/product/hinh4.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                    <div class="decss">
+                                                        <div class="dsstars">
+                                                            <ul>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="dstitle">
+                                                            <h3><a href="3_dan_on_canada_product_lv2_detail_01.html">Cashews Salted Caramel 113g</a></h3>
+                                                        </div>
+                                                        <div class="dsinfos" style="display: none;">
+                                                            <span id="tooltip_content4" class="tooltip_content">
+                                                                <div class="title-sp">Cashews Salted Caramel 113g</div>
+                                                                <div class="content-sp">
+                                                                    <div class="spL">
+                                                                        <img src="images/product/hinh4.jpg" alt="" />
+                                                                    </div>
+                                                                    <div class="spR">
+                                                                        <div class="col-item">
+                                                                            <div class="colL">Code </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">Pack Size </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">CBM </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">N.W </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">G.W </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">FCL 20' </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">FCL 40' </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">UPC Each</div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">UPC Carton</div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="clear"></div>
+                                                                </div>
+                                                            </span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="colsl tooltips tooltipstered" data-tooltip-content="#tooltip_content11">
+                                                <div class="itproductall">
+                                                    <div class="thumb">
+                                                        <a href="3_dan_on_canada_product_lv2_detail_01.html">
+                                                            <img src="images/product/hinh1.jpg" alt="">
+                                                        </a>
+                                                    </div>
+                                                    <div class="decss">
+                                                        <div class="dsstars">
+                                                            <ul>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                                <li class="active"><i class="fa fa-star"></i></li>
+                                                            </ul>
+                                                        </div>
+                                                        <div class="dstitle">
+                                                            <h3><a href="3_dan_on_canada_product_lv2_detail_01.html">Cashews Salted Caramel 113g</a></h3>
+                                                        </div>
+                                                        <div class="dsinfos" style="display: none;">
+                                                            <span id="tooltip_content11" class="tooltip_content">
+                                                                <div class="title-sp">Cashews Salted Caramel 113g</div>
+                                                                <div class="content-sp">
+                                                                    <div class="spL">
+                                                                        <img src="images/product/hinh1.jpg" alt="" />
+                                                                    </div>
+                                                                    <div class="spR">
+                                                                        <div class="col-item">
+                                                                            <div class="colL">Code </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">Pack Size </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">CBM </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">N.W </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">G.W </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">FCL 20' </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">FCL 40' </div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">UPC Each</div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                        <div class="col-item">
+                                                                            <div class="colL">UPC Carton</div>
+                                                                            <div class="colR">123</div>
+                                                                            <div class="clear"></div>
+                                                                        </div>
+                                                                    </div>
+                                                                    <div class="clear"></div>
+                                                                </div>
+                                                            </span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--==END - CONTENT==-->
+            <!--==BEGIN - FOOTER==-->
+            <div id="vnt-footer">
+                <div class="vntfooter">
+                    <div class="wrapping">
+                        <div class="vhfooter">
+                            <div class="grfoot">
+                                <div class="mcol">
+                                    <div class="tplogofoot">
+                                        <h2><a href="index.html"><img src="images/logoft.png" alt=""></a></h2>
+                                    </div>
+                                    <div class="tpcopyfoot hidden-xs hidden-sm">
+                                        <div class="copy">
+                                            Copyright © 2023 Dan-D Foods Ltd.
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="hcol">
+                                    <div class="tplinkfoot">
+                                        <div class="lktitle">
+                                            <h3>Global Company</h3>
+                                        </div>
+                                        <div class="lkconts">
+                                            <ul>
+                                                <li><a href="">Dan - D Foods ( Vancouver)</a></li>
+                                                <li><a href="">Dan - D - Pak (Qingdao)</a></li>
+                                                <li><a href="">Dan - D Foods (Toronto)</a></li>
+                                                <li><a href="">Dan - D Foods (Hong Kong)</a></li>
+                                                <li><a href="">Dan - D - Pak (USA)</a></li>
+                                                <li><a href="">DAN - D Foods (Thailand)</a></li>
+                                                <li><a href="">Dan D Pak Co., Ltd (Taiwan)</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bcol">
+                                    <div class="tpformfoot">
+                                        <div class="frtitle">
+                                            <h3>Sign up for</h3>
+                                        </div>
+                                        <div class="frnotes">Get new information and incentives from us </div>
+                                        <div class="frconts">
+                                            <form action="">
+                                                <div class="ctponsi">
+                                                    <input type="text" name="" id="" placeholder="Email">
+                                                    <button><i class="far fa-envelope"></i></button>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                    <div class="tpsocifoot">
+                                        <ul>
+                                            <li><a href=""><img src="images/isoc1.png" alt=""></a></li>
+                                            <li><a href=""><img src="images/isoc2.png" alt=""></a></li>
+                                            <li><a href=""><img src="images/isoc3.png" alt=""></a></li>
+                                            <li><a href=""><img src="images/isoc4.png" alt=""></a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="tpcopyfoot hidden-md hidden-lg">
+                                        <div class="copy">
+                                            Copyright © 2023 Dan-D Foods Ltd.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--==END - FOOTER==-->
+        </div>
+    </div>
+    <!--==BEGIN MENUMB==-->
+    <div class="menu_mobile">
+        <div class="divmm">
+            <div class="mmContent">
+                <div class="mmMenu">
+                    <ul class="mmMain">
+                        <li class="current"><a href="index.html">Home</a></li>
+                        <li><a href="2_dan_on_canada_about_01.html">About Us </a></li>
+                        <li><a href="3_dan_on_canada_product_01.html">Products </a>
+                            <ul>
+                                <li><a href=""><span>Dan-D Pak</span></a>
+                                    <ul>
+                                        <li><a href="">Cereals</a></li>
+                                        <li><a href="">Nuts</a></li>
+                                        <li><a href="">Fruits</a></li>
+                                        <li><a href="">Mixes</a></li>
+                                        <li><a href="">Snacks</a></li>
+                                    </ul>
+                                </li>
+                                <li><a href="">Dan-D Bulk</a></li>
+                                <li><a href="">Dan-D Organic</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="4_dan_on_canada_recipes_01.html">Recipes</a></li>
+                        <li><a href="5_dan_on_canada_locations_01.html">Locations</a></li>
+                        <li><a href="6_dan_on_canada_esg_01.html">ESG</a></li>
+                        <li><a href="7_dan_on_canada_investor-relation_01.html">Investor Relation</a></li>
+                    </ul>
+                </div>
+                <div class="close-mmenu">
+                    <span></span>
+                </div>
+            </div>
+            <div class="divmmbg"></div>
+        </div>
+    </div>
+    <!--==BEGIN MENUMB==-->
+    <div class="vnt-tool">
+        <div id="vnt-menu-fixed" >
+            <ul>
+                <li class="fxmaps">
+                    <a href=""><i class="fa fa-map-marker-alt"></i></a>
+                    <span><a href="">Liên hệ</a></span>
+                </li>
+
+                <li class="fxtop go_top">
+                    <a href="javascript:void(0)" onclick="jQuery('html,body').animate({scrollTop: 0},1000);"><i class="fa fa-angle-up"></i></a>
+                    <span>Đi lên trên</span>
+                </li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

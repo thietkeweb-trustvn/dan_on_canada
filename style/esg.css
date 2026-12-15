@@ -1,0 +1,1886 @@
+:root {
+    --yel: #FFE500;
+    --gold: #F9B233;
+    --bg: #F4F6FA;
+    --tx: #111111;--mu:# 3 D4450;
+    --red: #C62828;
+    --red2: #D32F2F;
+    --line: #DDE2EA;
+    --w: #FFFFFF;
+}
+html, body, #vnt-container{
+    overflow: unset;
+    position: unset;
+    overflow-x: clip
+}
+.tpesgindtt .ifgrip{
+
+}
+.tpesgindtb{
+    position: sticky;
+    position: -webkit-sticky;
+    top: 85px;
+    z-index: 12;
+}
+.gdmenutab{
+    position: sticky;
+    position: -webkit-sticky;
+    top: 0px;
+    border-bottom: 1px solid #eeeeee;
+    z-index: 14;
+    box-shadow: 0 0 0 1px #fff;
+}
+#vnt-header .mnfixed_wrap{
+    height: unset!important;
+}
+#vnt-header .mnfixed_self{
+    width: 100%!important;
+    position: relative!important;
+}
+.vntheader{
+    position: relative;
+    background-color: #ffffff;
+    padding: 10px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+.vntheader::before{
+    display: none;
+}
+.tplogohead{
+    top: unset;
+}
+.tpsubmnhead > ul > li > a{
+    color: #000000;
+}
+.tpsubmnhead > ul > li.current > a, .tpsubmnhead > ul > li:hover > a{
+    color: #ffffff;
+}
+.tplanghead .lhtitle{
+    background-color: #f4f7fc;
+}
+.hdfixed .vntheader{
+    transform: unset;
+    box-shadow: none;
+}
+body, html{
+    color: #000000;
+}
+.vhbtnslick .slick-arrow{
+    width: 50px;
+    height: 50px;
+    border: 1px solid #88898b;
+    border-radius: 100%;
+    color: #828385;
+    background-color: #f4f6fa;
+}
+.vhbtnslick .slick-arrow::before{
+    font-size: 25px;
+    line-height: 30px;
+}
+.vhbtnslick .slick-prev{
+    left: -70px;
+}
+.vhbtnslick .slick-next{
+    right: -70px;
+}
+.vhesgindpg{
+    background-color: #f4f6fa;
+}
+.menuTab{
+    overflow: hidden;
+}
+.menuTab .mc-menu{
+    padding: 9px 40px 9px 20px;
+}
+.hpesginfmm{
+    padding-bottom: 30px;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #d6d9dd;
+}
+.hpesginfmm .mmgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -13px;
+}
+.hpesginfmm .mmgrip > div{
+    padding: 0 13px;
+}
+.hpesginfmm .mmgrip .lcol{
+    width: 58.195%;
+}
+.hpesginfmm .mmgrip .rcol{
+    width: calc(100% - 58.195%);
+}
+.itesginfma{
+    position: relative;
+}
+.itesginfma .decss{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2;
+    padding: 20px 25px;
+    background-color: rgba(255, 255, 255, 0.8);
+    pointer-events: none;
+}
+.itesginfma .dsdates{
+    margin-bottom: 5px;
+}
+.itesginfma .dstitle{
+    margin-bottom: 10px;
+}
+.itesginfma .dstitle, .itesginfma .dstitle h3{
+    font-size: 25px;
+    line-height: 35px;
+    font-weight: 600;
+}
+.itesginfma .dsconts{
+    font-size: 16px;
+    line-height: 26px;
+    font-weight: 300;
+    max-height: 52px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+.tpesginfmb .mbrow{
+    margin-bottom: 22px;
+}
+.tpesginfmb .mbrow:last-child{
+    margin-bottom: 0;
+}
+.itesginfmb .mbgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -11px;
+}
+.itesginfmb .mbgrip > div{
+    padding: 0 11px;
+}
+.itesginfmb .mbgrip .mcol{
+    width: 44.76%;
+}
+.itesginfmb .mbgrip .hcol{
+    width: calc(100%  - 44.76%);
+}
+.itesginfmb .dsdates{
+    margin-bottom: 12px;
+}
+.itesginfmb .dstitle{
+    margin-bottom: 15px;
+}
+.itesginfmb .dstitle, .itesginfmb .dstitle h3{
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 600;
+}
+.itesginfmb .dstitle a{
+    max-height: 52px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+.hpesginfhh .hhlist{
+    margin-bottom: 10px;
+}
+.hpesginfhh .hhgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+.hpesginfhh .hhgrip > div{
+    padding: 0 15px;
+    width: 25%;
+    margin-bottom: 35px;
+}
+.itesginfhh .thumb{
+    margin-bottom: 15px;
+}
+.itesginfhh .dsdates{
+    margin-bottom: 5px;
+}
+.itesginfhh .dstitle{
+    margin-bottom: 15px;
+}
+.itesginfhh .dstitle, .itesginfhh .dstitle h3{
+    font-size: 18px;
+    line-height: 27px;
+    font-weight: 600;
+}
+.itesginfhh .dstitle a{
+    max-height: 54px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+.hpesginfbb{
+    padding: 70px 0 100px;
+    background-color: #f4f7fc;
+}
+.itesginfbb{
+    margin-bottom: 100px;
+}
+.itesginfbb:last-child{
+    margin-bottom: 0;
+}
+.itesginfbb .bbgrip{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    margin: 0 -52px;
+}
+.itesginfbb .bbgrip > div{
+    padding: 0 52px;
+    width: 50%;
+}
+.itesginfbb:nth-child(even) .bbgrip .mcol{
+    order: 2;
+}
+.itesginfbb .dstitle{
+    margin-bottom: 20px;
+}
+.itesginfbb .dstitle, .itesginfbb .dstitle h2{
+    font-size: 40px;
+    line-height: 55px;
+    font-weight: 600;
+}
+.itesginfbb .dstends{
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 300;
+} 
+.itesginfbb .dstends .tline{
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 600;
+    color: #d6382d;
+    position: relative;
+    padding-left: 20px;
+}
+.itesginfbb .dstends .tline::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 12px;
+    width: 6px;
+    height: 6px;
+    background-color: #d6382d;
+    border-radius: 100%;
+}
+.itesginfbb .thumb img{
+    width: 100%;
+}
+.hpesginftt{
+    padding: 40px 0;
+}
+.tpesginftt .ttgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+.tpesginftt .ttgrip > div{
+    padding: 0 15px;
+    width: 33.3333%;
+    margin-bottom: 30px;
+}
+.itesginftt{
+    text-align: center;
+}
+.itesginftt .vicon{
+    width: 140px;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+.itesginftt .vicon img{
+    max-height: 100%;
+    max-width: 100%;
+}
+.itesginftt .vtitl{
+    margin-bottom: 5px;
+}
+.itesginftt .vtitl, .itesginftt .vtitl h3{
+    font-size: 35px;
+    line-height: 45px;
+    font-weight: 700;
+}
+.itesginftt .vcont{
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 300;
+}
+.hpesginfnn{
+    padding: 45px 0 55px;
+    background-color: #f4f7fc;
+}
+.itesginfnn{
+    text-align: center;
+}
+.itesginfnn .nnthumb{
+    margin-bottom: 20px;
+}
+.itesginfnn .nndecss{
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 300;
+}
+.itesginfnn .nndecss p{
+    padding: 2px 0;
+}
+.hpesginfss{
+    padding: 45px 0 55px;
+    background-color: #d4e1f9;
+}
+.tpesginfss .sstitle{
+    text-align: center;
+    margin-bottom: 25px;
+    color: #000000;
+}
+.tpesginfss .sstitle, .tpesginfss .sstitle h3{
+    font-size: 25px;
+    line-height: 35px;
+    font-weight: 600;
+}
+.tpesginfss .sslist{
+    margin-bottom: 5px;
+}
+.tpesginfss .ssgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -22.5px;
+}
+.tpesginfss .ssgrip > div{
+    padding: 0 22.5px;
+    width: 33.3333%;
+    margin-bottom: 45px;
+}
+.itesginfss .thumb{
+    margin-bottom: 15px;
+}
+.itesginfss .dstitle{
+    margin-bottom: 5px;
+}
+.itesginfss .dstitle, .itesginfss .dstitle h3{
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 600;
+}
+.itesginfss .dstitle a{
+    height: 56px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+.itesginfss .dstens{
+    color: #555555;
+    font-size: 16px;
+    line-height: 28px;
+    height: 56px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    margin-bottom: 10px;
+}
+.itesginfss .dsviews a{
+    display: inline-block;
+    color: #d6382d;
+    font-size: 16px;
+    line-height: 20px;
+    border-bottom: 1px solid #d6382d;
+}
+.hpesgindaa{
+    background-color: #f4f6fa;
+    padding-bottom: 5px;
+}
+.tpesgindam{
+    position: relative;
+    margin-top: -60px;
+    margin-bottom: 70px;
+}
+.tpesgindam .amwrap{
+    max-width: 1030px;
+    margin: 0 auto;
+}
+.tpesgindam .aminfos{
+    padding: 20px 50px 50px;
+    background: rgba(255, 255, 255, .74);
+    -webkit-backdrop-filter: blur(6px) saturate(1.15);
+    backdrop-filter: blur(6px) saturate(1.15);
+    border: 1px solid rgba(255, 255, 255, .55);
+    color: var(--tx);
+    border-radius: 20px;
+    box-shadow: 0 18px 44px rgba(17, 17, 17, .12);
+}
+.tpesgindam .aminfos, .tpesgindam .aminfos a{
+    color: #111111;
+}
+.tpesgindam .aminfos{
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:"eb eb""h1 jp""tx tx";
+    align-items: center;
+    column-gap: 32px;
+}
+.tpesgindam .icapts{
+    text-transform: uppercase;
+    font-weight: 700;
+    position: relative;
+    padding-left: 50px;
+}
+.tpesgindam .icapts::before{
+    content: '';
+    position: absolute;
+    top: 7px;
+    left: 0;
+    width: 38px;
+    height: 9px;
+    background-color: #f9b233;
+}
+.tpesgindam .ititle{
+    margin-bottom: 5px;
+}
+.tpesgindam .ititle, .tpesgindam .ititle h2{
+    font-size: 40px;
+    line-height: 50px;
+    font-weight: bold;
+}
+.tpesgindam .iconts{
+    font-size: 16px;
+    line-height: 25px;
+}
+.tpesgindam .iflink ul{
+    display: flex;
+    flex-wrap: wrap;
+}
+.tpesgindam .iflink li{
+    display: flex;
+    align-items: center;
+    align-content: center;
+}
+.tpesgindam .iflink li::after{
+    content: '';
+    width: 1px;
+    height: 10px;
+    background-color: #000000;
+    margin: 0 12px;
+}
+.tpesgindam .iflink li:last-child::after{
+    display: none;
+}
+.tpesgindam .iflink li a{
+    display: block;
+    padding: 5px 0;
+    position: relative;
+    font-size: 16px;
+    line-height: 25px;
+}
+.tpesgindam .iflink li a::before{
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 2px;
+    width: 0;
+    background-color: #f9b233;
+    -webkit-transition: all 0.3s linear;
+    -o-transition: all 0.3s linear;
+    transition: all 0.3s linear;
+}
+.tpesgindam .iflink li.active a::before,
+.tpesgindam .iflink li:hover a::before{
+    width: 100%;
+}
+.tpesgindam .ifdecs{
+    display: contents;
+}
+.tpesgindam .icapts{
+    grid-area: eb;
+    margin-bottom: 5px;
+}
+.tpesgindam .ititle{
+    grid-area: h1;
+    margin-bottom: 0;
+}
+.tpesgindam .iflink{
+    grid-area: jp;
+}
+.tpesgindam .iconts{
+    grid-area: tx;
+    margin-top: 5px;
+}
+.tpesgindam .iflink ul{
+    margin: 0;
+    padding: 0;
+    list-style: none; 
+    justify-content: flex-end;
+}
+.tpesgindab{
+    margin-bottom: 45px;
+    text-align: center;
+}
+.tpesgindab .abwrap{
+    max-width: 1030px;
+    margin: 0 auto;
+}
+.tpesgindab .abcapts{
+    color: #d6382d;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+}
+.tpesgindab .abconts{
+    font-size: 35px;
+    line-height: 50px;
+}
+.tpesgindab .abviews{
+    margin-top: 15px;
+}
+.tpesgindab .abviews a{
+    display: inline-block;
+    font-size: 16px;
+    line-height: 25px;
+    text-decoration: underline;
+}
+.tpesgindah{
+    margin-bottom: 65px;
+}
+.tpesgindah .ahcapts{
+    color: #d6382d;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.tpesgindah .ahtitle{
+    margin-bottom: 30px;
+}
+.tpesgindah .ahtitle, .tpesgindah .ahtitle h2{
+    font-size: 40px;
+    line-height: 50px;
+    font-weight: 400;
+}
+.tpesgindah .ahconts{
+    margin-bottom: 20px;
+}
+.tpesgindah .ctgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+.tpesgindah .ctgrip > div{
+    padding: 0 15px;
+    width: 25%;
+}
+.itesgindah{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid var(--line);
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-transition: all 0.3s linear;
+    -o-transition: all 0.3s linear;
+    transition: all 0.3s linear;
+}
+.itesgindah:hover{
+    border-color: var(--red);
+}
+.itesgindah .thumb{
+    display: block;
+    padding-top: 65.56%;
+    position: relative;
+    overflow: hidden;
+}
+.itesgindah .thumb a img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.itesgindah .decss{
+    padding: 24px 24px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+.itesgindah .dnumbs{
+    font-family: var(--hf);
+    font-size: 36px;
+    line-height: 1;
+    color: var(--red2);
+}
+.itesgindah .dtitle, .itesgindah .dtitle h3{
+    font-size: 25px;
+    line-height: 35px;
+    font-weight: 400;
+}
+.itesgindah:hover .dtitle a{
+    color: var(--red);
+}
+.itesgindah .dconts{
+    font-size: 14px;
+    color: var(--mu);
+    flex: 1;
+}
+.itesgindah .dviews a{
+    display: inline-block;
+    text-decoration: underline;
+}
+.hpesgindbb{
+    padding: 75px 0 80px;
+    background-color: var(--red);
+    border-top: 6px solid var(--yel);
+
+}
+.hpesgindbb, .hpesgindbb a{
+    color: #ffffff;
+}
+.tpesgindbb .bbtitle{
+    margin-bottom: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 20px;
+    justify-content: space-between;
+}
+.tpesgindbb .bbtitle .tname{
+    text-transform: uppercase;
+    color: var(--yel);
+    font-weight: bold;
+}
+.tpesgindbb .bbtitle .tdate{
+    color: #ffffff;
+}
+.tpesgindbb .ctgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+    gap: 35px 0;
+}
+.tpesgindbb .ctgrip > div{
+    padding: 0 15px;
+    width: calc(100% / 3);
+}
+.itesgindbb{
+    padding-top: 35px;
+    border-top: 1px solid var(--yel);
+}
+.itesgindbb .vnumb{
+    font-size: 70px;
+    line-height: 70px;
+    color: var(--yel);
+    margin-bottom: 15px;
+}
+.itesgindbb .vdecs{
+    font-size: 14px;
+    line-height: 25px;
+}
+.hpesgindtt{
+    padding: 65px 0 60px;
+    background-color: #f4f6fa;
+}
+.hpesgindtt .ttitem{
+    margin-bottom: 65px;
+}
+.hpesgindtt .ttitem:last-child{
+    margin-bottom: 0;
+}
+.tpesgindtt .tttitle{
+    margin-bottom: 30px;
+}
+.tpesgindtt .tttitle .ttgrip{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    align-content: flex-end;
+    gap: 8px 20px;
+}
+.tpesgindtt .tttitle .tcapt{
+    font-size: 14px;
+    line-height: 20px;
+    color: #d6382d;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.tpesgindtt .tttitle .tname, .tpesgindtt .tttitle .tname h2{
+    font-size: 40px;
+    line-height: 50px;
+    font-weight: 400;   
+}
+.tpesgindtt .tttitle .tview a{
+    display: inline-block;
+    font-size: 16px;
+    line-height: 25px;
+    text-decoration: underline;
+}
+.itesgindta{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    background: #fff;
+    border: 1px solid var(--line);
+    text-decoration: none;
+    cursor: pointer;
+    -webkit-transition: all 0.3s linear;
+    -o-transition: all 0.3s linear;
+    transition: all 0.3s linear;
+}
+.itesgindta:hover{
+    border-color: var(--red);
+}
+.itesgindta .decss{
+    padding: 25px 29px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+}
+.itesgindta .ddates{
+    font-size: 14px;
+    line-height: 22px;
+}
+.itesgindta .dtitle{
+    margin-bottom: 10px;
+    flex: 1;
+}
+.itesgindta .dtitle, .itesgindta .dtitle h3{
+    font-size: 22px;
+    line-height: 30px;
+    font-weight: 400;
+}
+.itesgindta .dtitle a{
+    display: inline-block;
+    max-height: 90px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+}
+.itesgindta .dviews a{
+    display: inline-block;
+    text-decoration: underline;
+}
+.tpesgindtt .ttinfos{
+    margin-bottom: 25px;
+}
+.tpesgindtt .ifgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+    gap: 30px 0;
+}
+.tpesgindtt .ifgrip > div{
+    padding: 0 15px;
+}
+.tpesgindtt .ifgrip .mcol{
+    width: 58.334%;
+}
+.tpesgindtt .ifgrip .hcol{
+    width: calc(100% - 58.334%);
+}
+.tpesgindtb .tbgrip{
+    display: flex;
+    flex-wrap: wrap;
+}
+.tpesgindtb .tbgrip .lcol{
+    width: 35.823%;
+}
+.tpesgindtb .tbgrip .rcol{
+    width: calc(100% - 35.823%);
+}
+.tpesgindtb .tbinfos{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    flex: 1;
+    padding: 30px 30px 25px 30px;
+    border-right: 5px solid var(--yel);
+    background-color: #c62828;
+}
+.tpesgindtb .tbinfos, .tpesgindtb .tbinfos a{
+    color: #ffffff;
+}
+.tpesgindtb .intend .vyear{
+    font-size: 55px;
+    line-height: 60px;
+    color: #ffe500;
+}
+.tpesgindtb .intend .vtext{
+    font-size: 22px;
+    line-height: 30px;
+}
+.tpesgindtb .tbdecss{
+    height: 100%;
+    background-color: #ffffff;
+    padding: 28px 25px 30px 30px;
+    border: 1px solid #dde2ea;
+    border-left: none;
+}
+.tpesgindtb .dcapts{
+    font-size: 14px;
+    line-height: 22px;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: #d6382d;
+    margin-bottom: 25px;
+}
+.tpesgindtb .dtitle{
+    margin-bottom: 12px;
+}
+.tpesgindtb .dtitle, .tpesgindtb .dtitle h3{
+    font-size: 30px;
+    line-height: 40px;
+    font-weight: 400;
+}
+.tpesgindtb .dconts{
+    font-size: 14px;
+    line-height: 25px;
+    margin-bottom: 10px;
+}
+.tpesgindtb .dlinks{
+    margin-bottom: 10px;
+}
+.tpesgindtb .dlinks a{
+    display: inline-block;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: bold;
+    padding: 15px 40px;
+    background-color: #d6382d;
+    color: #ffffff;
+}
+.tpesgindtb .dlinks a:hover{
+    background-color: #ffe500;
+    color: #000000;
+}
+.tpesgindtc{
+    margin-bottom: 25px;
+}
+.tpesgindtc:last-child{
+    margin-bottom: 0;
+}
+.tpesgindtc .tcname{
+    font-size: 22px;
+    line-height: 30px;
+    margin-bottom: 15px;
+}
+.itesgindtc{
+    padding: 15px 0;
+    border-top: 1px solid #dde2ea;
+}
+.tpesgindtc:last-child .itesgindtc:last-child{
+    border-bottom: 1px solid #dde2ea;
+}
+.itesgindtc .vvgrip{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    margin: 0 -5px;
+}
+.itesgindtc .vvgrip > div{
+    padding: 0 5px;
+}
+.itesgindtc .vvgrip .xcol{
+    width: 100px;
+}
+.itesgindtc .vvgrip .ycol{
+    width: calc(100% - 150px);
+}
+.itesgindtc .vvgrip .zcol{
+    width: 50px;
+}
+.itesgindtc .vyear{
+    font-size: 35px;
+    line-height: 35px;
+    color: #d6382d;
+}
+.itesgindtc .vtend{
+    font-size: 14px;
+    line-height: 22px;
+    max-width: 300px;
+}
+.itesgindtc .vtend .tm{
+    font-size: 18px;
+    line-height: 25px;
+}
+.tpesgindtd{
+    margin-bottom: 30px;
+}
+.tpesgindtd .tdtitle{
+    margin-bottom: 15px;
+    font-size: 22px;
+    line-height: 30px;
+}
+.tpesgindtd .ctgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+    gap: 10px 0;
+}
+.tpesgindtd .ctgrip > div{
+    padding: 0 15px;
+    width: 50%;
+}
+.itesgindtd{
+    border: 1px solid #dde2ea;
+    border-top: 5px solid #ffe500;
+    background-color: #ffffff;
+}
+.itesgindtd .vvgrip{
+    display: flex;
+    flex-wrap: wrap;
+}
+.itesgindtd .vvgrip .lcol{
+    width: 170px;
+}
+.itesgindtd .vvgrip .rcol{
+    width: calc(100% - 170px);
+}
+.itesgindtd .thumb{
+    display: block;
+    padding-top: 100%;
+    position: relative;
+    overflow: hidden;
+    min-height: 100%;
+}
+.itesgindtd .thumb img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.itesgindtd .decss{
+    padding: 20px 25px 20px 30px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.itesgindtd .dyear{
+    margin-bottom: 5px;
+    color: #d6382d;
+    font-size: 35px;
+    line-height: 45px;
+}
+.itesgindtd .dname{
+    margin-bottom: 5px;
+}
+.itesgindtd .dname, .itesgindtd .dname h3{
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 400;
+}
+.itesgindtd .dtend{
+    font-size: 14px;
+    line-height: 22px;
+}
+.tpesgindte .tetitle{
+    margin-bottom: 15px;
+    font-size: 22px;
+    line-height: 30px;
+}
+.tpesgindte .teconts{
+    margin-bottom: 25px;
+}
+.slesgindte {
+    padding: 10px 0;
+    border-top: 5px solid #ffe500;
+    border-bottom: 1px solid #dde2ea;
+    background-color: #ffffff;
+    position: relative;
+}
+.slesgindte::before{
+    content: '';
+    position: absolute;
+    top: -5px;
+    left: 0;
+    height: calc(100% + 6px);
+    width: 90px;
+    background: #F4F6FA;
+    background: linear-gradient(90deg, rgba(244, 246, 250, 1) 0%, rgba(244, 246, 250, 1) 30%, rgba(244, 246, 250, 0) 100%);
+    z-index: 1;
+    pointer-events: none;
+}
+.slesgindte::after{
+    content: '';
+    position: absolute;
+    top: -5px;
+    right: 0;
+    height: calc(100% + 6px);
+    width: 90px;
+    background: #F4F6FA;
+    background: linear-gradient(270deg, rgba(244, 246, 250, 1) 0%, rgba(244, 246, 250, 1) 30%, rgba(244, 246, 250, 0) 100%);
+    z-index: 1;
+    pointer-events: none;
+}
+.itesgindte a{
+    display: block;
+    padding-top: 53.56%;
+    position: relative;
+    overflow: hidden;
+}
+.itesgindte a img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 90%;
+    max-height: 90%;
+}
+.hpesgindcc{
+    background-color: #f4f6fa;
+    padding: 20px 0;
+}
+.tpesgindcc .cctitle{
+    margin-bottom: 30px;
+}
+.tpesgindcc .cctitle .ttgrip{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    align-content: flex-end;
+    gap: 5px 20px;
+}
+.tpesgindcc .cctitle .tcapt{
+    color: #d6382d;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: bold;
+}
+.tpesgindcc .cctitle .tname, .tpesgindcc .cctitle .tname h2{
+    font-size: 40px;
+    line-height: 50px;
+    font-weight: 400;
+}
+.tpesgindcc .cctitle .ttend{
+    font-size: 16px;
+    line-height: 25px;
+}
+.hpesginddd{
+    padding-bottom: 70px;
+}
+.tpesginddd .ddgrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+    gap: 20px 0;
+}
+.tpesginddd .ddgrip > div{
+    padding: 0 15px;
+}
+.tpesginddd .ddgrip .mlcol{
+    width: calc(100% - 400px);
+}
+.tpesginddd .ddgrip .hrcol{
+    width: 400px;
+}
+.tpesgindda{
+    padding: 25px 30px 45px;
+    border: 1px solid #dde2ea;
+    background-color: #ffffff;
+}
+.tpesgindda .fminput{
+    margin-bottom: 20px;
+}
+.tpesgindda .ingrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+    gap: 20px 0;
+}
+.tpesgindda .ingrip > div{
+    padding: 0 15px;
+}
+.tpesgindda .ingrip .hcol{
+    width: 50%;
+}
+.tpesgindda .ingrip .mcol{
+    width: 100%;
+}
+.tpesgindda .fmgroup label{
+    display: block;
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.tpesgindda .fmgroup select, .tpesgindda .fmgroup input{
+    width: 100%;
+    height: 45px;
+    padding: 0 16px;
+    border: 1px solid #9aa3af;
+    font-size: 15px;
+    line-height: 25px;
+}
+.tpesgindda .fmgroup textarea{
+    width: 100%;
+    height: 95px;
+    padding: 10px 16px;
+    border: 1px solid #9aa3af;
+    resize: none;
+    font-size: 15px;
+    line-height: 25px;
+}
+.tpesgindda .fmgroup input[type="file"]{
+    padding: 6px 10px;
+}
+.tpesgindda .fmnotes{
+    margin-bottom: 20px;
+    font-size: 15px;
+    line-height: 25px;
+}
+.tpesgindda .fmbuton button, .tpesgindda .fmbuton a{
+    display: inline-block;
+    font-size: 15px;
+    line-height: 25px;
+    font-weight: bold;
+    padding: 10px 45px;
+    border: none;
+    background-color: #d6382d;
+    color: #ffffff;
+}
+.tpesgindda .fmbuton button:hover, .tpesgindda .fmbuton a:hover{
+    background-color: #ffe500;
+    color: #000000;
+}
+.tpesginddb{
+    border: 1px solid #dde2ea;
+    border-top: 5px solid #ffe500;
+    padding: 25px 30px 30px;
+    background-color: #ffffff;
+}
+.tpesginddb .dbtitle{
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    color: #d6382d;
+    font-weight: bold;
+}
+.tpesginddb .dbconts{
+    font-size: 15px;
+    line-height: 25px;
+}
+.tpesginddb .dbconts li{
+    margin-bottom: 10px;
+}
+.tpesginddb .dbconts li:last-child{
+    margin-bottom: 0;
+}
+.tpesgindtf .tfinfo{
+    margin-bottom: 25px;
+    display: grid;
+    gap: 20px 0;
+} 
+.tpesgindtf .tfname{
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    font-size: 14px;
+    line-height: 22px;
+    font-weight: bold;
+}
+.tpesgindtf .ligrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+    gap: 30px 0;
+}
+.tpesgindtf .ligrip > div{
+    padding: 0 15px;
+    width: 25%;
+}
+.itesgindtf{
+    border: 1px solid #dde2ea;
+    background-color: #ffffff;
+    cursor: pointer;
+    -webkit-transition: all 0.3s linear;
+    -o-transition: all 0.3s linear;
+    transition: all 0.3s linear;
+}
+.itesgindtf:hover{
+    border-color: #d6382d;
+}
+.itesgindtf .thumb{
+    display: block;
+    padding-top: 49.63%;
+    position: relative;
+    overflow: hidden;
+}
+.itesgindtf .thumb img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    max-width: 80%;
+    max-height: 80%;
+}
+.hpesgindnn{
+    padding: 50px 0 65px;
+}
+.tpesgindnn .nntitle{
+    margin-bottom: 15px;
+}
+.tpesgindnn .nntitle, .tpesgindnn .nntitle h1, .tpesgindnn .nntitle h2{
+    font-size: 40px;
+    line-height: 50px;
+    font-weight: bold;
+}
+.tpesgindnn .nnmenus{
+    margin-bottom: 30px;
+    border-bottom: 1px solid #dde2ea;
+}
+.tpesgindnn .nnmenus ul{
+    display: flex;
+    gap: 0 34px;
+    border-bottom: 1px solid var(--line);
+    overflow-x: auto;
+}
+.tpesgindnn .nnmenus ul::-webkit-scrollbar{
+    width: 0;
+    height: 5px;
+    background-color: transparent;
+}
+.tpesgindnn .nnmenus ul::-webkit-scrollbar-thumb {
+    background-color: var(--red);
+    border-radius: 25px;
+}
+.tpesgindnn .nnmenus li a{
+    font-size: 16px;
+    line-height: 25px;
+    text-decoration: none;
+    padding: 10px 0 10px;
+    border-bottom: 3px solid transparent;
+    white-space: nowrap;
+    display: inline-block;
+}
+.tpesgindnn .nnmenus li.active a{
+    border-bottom-color: var(--red2);
+    font-weight: 700;
+    box-shadow: inset 0 -6px 0 -3px var(--yel);
+}
+.tpesgindnn .ctlist{
+    margin-bottom: 30px;
+}
+.tpesgindnn .ligrip{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+    gap: 30px 0;
+}
+.tpesgindnn .ligrip > div{
+    padding: 0 15px;
+    width: calc(100% / 3);
+}
+.vhdetaispg{
+    background-color: #f4f6fa;
+}
+.hpdetaispg{
+    margin-bottom: 60px;
+}
+.vhdetaispg .dtpadd{
+    padding: 45px 0 80px;
+}
+.tpdetaispg{
+    margin-bottom: 30px;
+}
+.tpdetaispg .dttitle{
+    margin-bottom: 10px;
+}
+.tpdetaispg .dttitle, .tpdetaispg .dttitle h1, .tpdetaispg .dttitle h2{
+    font-size: 46px;
+    line-height: 56px;
+    font-weight: 400;
+}
+.tpdetaispg .dtdates{
+    margin-bottom: 30px;
+}
+.the-content{
+    font-size: 16px;
+    line-height: 30px;
+}
+.the-content h3{
+    font-size: 20px;
+}
+.hportherpg .ortitle{
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-end;
+    align-content: flex-end;
+    gap: 10px 20px;
+}
+.hportherpg .ortitle .tname, .hportherpg .ortitle .tname h2{
+    font-size: 40px;
+    line-height: 50px;
+    font-weight: 400;
+}
+.hportherpg .ortitle .tview a{
+    display: inline-block;
+    font-size: 16px;
+    line-height: 25px;
+    text-decoration: underline;
+}
+@media all and (max-width: 1350px){
+    .vhbtnslick .slick-prev{
+        left: -10px;
+    }
+    .vhbtnslick .slick-next{
+        right: -10px;
+    }
+}
+@media all and (max-width: 1200px){
+    .hpesginfbb{
+        padding: 20px 0 30px;
+    }
+    .itesginfbb{
+        margin-bottom: 35px;
+    }
+    .itesginfbb .bbgrip{
+        margin: 0 -15px;
+    }
+    .itesginfbb .bbgrip > div{
+        padding: 0 15px;
+    }
+    .itesginfbb .dstitle{
+        margin-bottom: 10px;
+    }
+    .itesginfbb .dstitle, .itesginfbb .dstitle h2{
+        font-size: 25px;
+        line-height: 35px;
+    }
+    .itesginfbb .dstends{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .itesginfbb .dstends .tline{
+        font-size: 18px;
+        line-height: 27px;
+    }
+}
+@media all and (max-width: 991px){
+    .menu_mobile .icon_menu .style_icon, .menu_mobile .icon_menu .style_icon::before, .menu_mobile .icon_menu .style_icon::after{
+        background-color: #333333;
+    }
+    .gdmenutab{
+        padding: 10px 0;
+        background-color: #ffffff;
+    }
+    .hpesginfmm {
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+    }
+    .hpesginfmm .mmgrip .lcol{
+        width: 100%;
+        margin-bottom: 20px;
+    }
+    .hpesginfmm .mmgrip .rcol{
+        width: 100%;
+    }
+    .hpesginfhh .hhgrip{
+        margin: 0 -10px;
+    }
+    .hpesginfhh .hhgrip > div{
+        width: 33.333%;
+        padding: 0 10px;
+        margin-bottom: 20px;
+    }
+    .itesginfhh .dsdates{
+        font-size: 13px;
+        line-height: 20px;
+    }
+    .itesginfhh .dstitle{
+        margin-bottom: 0;
+    }
+    .itesginfhh .dstitle, .itesginfhh .dstitle h3{
+        font-size: 15px;
+        line-height: 20px;
+    }
+    .itesginfhh .dstitle a{
+        max-height: 60px;
+        -webkit-line-clamp: 3;
+    }
+    .itesginfhh .dsreads{
+        display: none;
+    }
+    .hpesginftt{
+        padding: 25px 0;
+    }
+    .itesginftt .vicon{
+        width: 85px;
+        height: 85px;
+    }
+    .itesginftt .vtitl, .itesginftt .vtitl h3{
+        font-size: 25px;
+        line-height: 35px;
+    }
+    .itesginftt .vcont{
+        font-size: 14px;
+        line-height: 21px;
+    }
+    .hpesginfnn{
+        padding: 25px 0;
+    }
+    .itesginfnn .nndecss{
+        font-size: 15px;
+        line-height: 25px;
+    }
+    .hpesginfss{
+        padding: 25px 0 35px;
+    }
+    .tpesginfss .sstitle{
+        margin-bottom: 20px;
+    }
+    .tpesginfss .sstitle, .tpesginfss .sstitle h3{
+        font-size: 18px;
+        line-height: 27px;
+    }
+    .tpesginfss .ssgrip{
+        margin: 0 -10px;
+    }
+    .tpesginfss .ssgrip > div{
+        padding: 0 10px;
+        margin-bottom: 20px;
+    }
+    .itesginfss .dstitle, .itesginfss .dstitle h3{
+        font-size: 13px;
+        line-height: 19px;
+    }
+    .itesginfss .dstitle a{
+        height: 57px;
+    }
+    .itesginfss .dstens{
+        font-size: 12px;
+        height: 36px;
+        line-height: 18px;
+    }
+    .itesginfss .dsviews a{
+        font-size: 13px;
+        line-height: 17px;
+    }
+    .tpesgindam{
+        margin-top: -40px;
+        margin-bottom: 40px;
+    }
+    .tpesgindam .aminfos{
+        padding: 20px;
+    }
+    .tpesgindam .icapts{
+        font-size: 14px;
+        line-height: 20px;
+        margin-bottom: 8px;
+    }
+    .tpesgindam .ititle{
+        margin-bottom: 8px;
+    }
+    .tpesgindam .ititle, .tpesgindam .ititle h2{
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .tpesgindam .iconts{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .tpesgindam .aminfos{
+        padding: 20px 20px 25px;
+        grid-template-columns: 1fr;
+        grid-template-areas: "eb" "h1" "tx" "jp";
+    }
+    .tpesgindam .ititle, .tpesgindam .ititle h2{ 
+        font-size: 28px; 
+        line-height: 36px; 
+    }
+    .tpesgindam .iflink{ 
+        margin-top: 5px;
+    }
+    .tpesgindam .iflink ul{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: 20px;
+    }
+    .tpesgindam .iflink li::after{ 
+        display: none; 
+    }
+    .tpesgindam .iflink li a{
+        display: inline-block;
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .tpesgindab{
+        margin-bottom: 20px;
+    }
+    .tpesgindab .abconts{
+        font-size: 22px;
+        line-height: 30px;
+    }
+    .tpesgindab .abviews{
+        margin-top: 5px;
+    }
+    .tpesgindah{
+        margin-bottom: 35px;
+    }
+    .tpesgindah .ahtitle, .tpesgindah .ahtitle h2{
+        font-size: 26px;
+        line-height: 36px;
+    }
+    .tpesgindah .ctgrip{
+        margin: 0 -5px;
+        gap: 10px 0;
+    }
+    .tpesgindah .ctgrip > div{
+        padding: 0 5px;
+    }
+    .itesgindah .decss{
+        padding: 15px 8px 20px 15px;
+    }
+    .itesgindah .dnumbs{
+        font-size: 24px;
+    }
+    .itesgindah .dtitle, .itesgindah .dtitle h3{
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .hpesgindbb{
+        padding: 45px 0;
+    }
+    .tpesgindbb .ctgrip{
+        gap: 20px 0;
+        margin: 0 -10px;
+    }
+    .tpesgindbb .ctgrip > div{
+        padding: 0 10px;
+    }
+    .itesgindbb{
+        padding-top: 18px;
+    }
+    .itesgindbb .vnumb{
+        font-size: 40px;
+        line-height: 40px;
+    }
+    .hpesgindtt{
+        padding: 20px 0 45px;
+    }
+    .hpesgindtt .ttitem{
+        margin-bottom: 40px;
+    }
+    .tpesgindtt .tttitle .tname, .tpesgindtt .tttitle .tname h2{
+        font-size: 26px;
+        line-height: 34px;
+    }
+    .itesgindta .decss{
+        padding: 20px 20px 25px;
+    }
+    .itesgindta .dtitle, .itesgindta .dtitle h3{
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .itesgindta .dtitle a{
+        max-height: 75px;
+    }
+    .tpesgindtt .ifgrip .mcol{
+        width: 100%;
+    }
+    .tpesgindtt .ifgrip .hcol{
+        width: 100%;
+    }
+    .tpesgindtd .ctgrip > div{
+        width: 100%;
+    }
+    .tpesgindtd .tdtitle, .tpesgindte .tetitle{
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .slesgindte{
+        width: calc(100% + 20px);
+        margin-right: -20px;
+    }
+    .slesgindte::before, .slesgindte::after{
+        width: 50px;
+    }
+    .tpesgindcc .cctitle .tname, .tpesgindcc .cctitle .tname h2{
+        font-size: 26px;
+        line-height: 34px;
+    }
+    .tpesgindcc .cctitle .ttend{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .tpesginddd .ddgrip .mlcol{
+        width: 100%;
+    }
+    .tpesginddd .ddgrip .hrcol{
+        width: 100%;
+    }
+    .tpesgindtf .tfinfo{
+        margin-bottom: 20px;
+    }
+    .tpesgindtf .ligrip{
+        margin: 0 -5px;
+        gap: 10px 0;
+    }
+    .tpesgindtf .ligrip > div{
+        padding: 0 5px;
+    }
+    .tpesgindtt .tttitle{
+        margin-bottom: 20px;
+    }
+    .hpesgindnn{
+        padding: 25px 0 40px;
+    }
+    .tpesgindnn .nntitle{
+        margin-bottom: 10px;
+    }
+    .tpesgindnn .nntitle, .tpesgindnn .nntitle h1, .tpesgindnn .nntitle h2{
+        font-size: 26px;
+        line-height: 34px;
+    }
+    .tpesgindnn .nnmenus{
+        margin-bottom: 20px;
+    }
+    .tpesgindnn .nnmenus ul{
+        scrollbar-width: none;
+        scrollbar-height: none;
+    }
+    .tpesgindnn .ligrip{
+        margin: 0 -10px;
+        gap: 20px 0;
+    }
+    .tpesgindnn .ligrip > div{
+        padding: 0 10px;
+        width: 50%;
+    }
+    .vhdetaispg .dtpadd{
+        padding: 30px 0 60px;
+    }
+    .tpdetaispg .dttitle, .tpdetaispg .dttitle h1, .tpdetaispg .dttitle h2{
+        font-size: 28px;
+        line-height: 35px;
+    }
+    .tpdetaispg .dtdates{
+        margin-bottom: 15px;
+    }
+    .the-content{
+        font-size: 15px;
+    }
+    .the-content h3{
+        font-size: 18px;
+    }
+    .tpdetaispg{
+        margin-bottom: 25px;
+    }
+    .hpdetaispg{
+        margin-bottom: 30px;
+    }
+    .hportherpg .ortitle{
+        margin-bottom: 20px;
+    }
+    .hportherpg .ortitle .tname, .hportherpg .ortitle .tname h2{
+        font-size: 26px;
+        line-height: 34px;
+    }
+    .hportherpg .ortitle .tview a{
+        font-size: 14px;
+    }
+}
+@media all and (max-width: 767px){
+    .itesginfma .decss{
+        padding: 14px 16px;
+    }
+    .itesginfma .dsdates{
+        font-size: 13px;
+    }
+    .itesginfma .dstitle{
+        margin-bottom: 0;
+    }
+    .itesginfma .dstitle, .itesginfma .dstitle h3{
+        font-size: 18px;
+        line-height: 27px;
+    }
+    .itesginfma .dsconts{
+        display: none;
+    }
+    .itesginfmb .dsdates{
+        margin-bottom: 5px;
+    }
+    .itesginfmb .dstitle{
+        margin-bottom: 0;
+    }
+    .itesginfmb .dsreads{
+        display: none;
+    }
+    .itesginfmb .mbgrip{
+        margin: 0 -8px;
+    }
+    .itesginfmb .mbgrip > div{
+        padding: 0 8px;
+    }
+    .itesginfmb .dstitle, .itesginfmb .dstitle h3{
+        font-size: 16px;
+        line-height: 22px;
+    }
+    .itesginfmb .dstitle a{
+        max-height: 66px;
+        -webkit-line-clamp: 3;
+    }
+    .hpesginfhh .hhgrip > div{
+        width: 50%;
+    }
+    .itesginfbb .bbgrip > div{
+        width: 100%;
+        order: unset!important;
+        margin-bottom: 20px;
+    }
+    .itesginfbb .bbgrip > div:last-child{
+        margin-bottom: 0;
+    }
+    .tpesginftt .ttgrip{
+        margin: 0 -10px;
+    }
+    .tpesginftt .ttgrip > div{
+        width: 50%;
+        padding: 0 10px;
+        margin-bottom: 20px;
+    }
+    .tpesginfss .ssgrip > div{
+        width: 50%;
+    }
+    .tpesgindah .ctgrip > div{
+        width: 50%;
+    }
+    .tpesgindbb .ctgrip > div{
+        width: 50%;
+    }
+    .tpesgindtb .tbgrip .lcol{
+        width: 100%;
+    }
+    .tpesgindtb .tbgrip .rcol{
+        width: 100%;
+    }
+    .tpesgindtb .tbinfos{
+        border-right: none;
+        border-bottom: 5px solid #ffe500;
+        padding: 15px 20px 22px;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: row;
+        gap: 5px 20px;
+    }
+    .tpesgindtb .tbinfos .intend{
+        text-align: right;
+    }
+    .tpesgindtb .intend .vyear{
+        font-size: 40px;
+        line-height: 50px;
+    }
+    .tpesgindtb .intend .vtext{
+        font-size: 15px;
+        line-height: 25px;
+    }
+    .tpesgindtb .tbdecss{
+        padding: 15px 20px 25px;
+        border-top: none;
+        border-left: 1px solid #dde2ea;
+    }
+    .tpesgindtb .dcapts{
+        margin-bottom: 10px;
+    }
+    .tpesgindtb .dtitle, .tpesgindtb .dtitle h3{
+        font-size: 22px;
+        line-height: 30px;
+    }
+    .tpesgindtc{
+        margin-bottom: 15px;
+    }
+    .tpesgindtc .tcname{
+        font-size: 18px;
+        line-height: 25px;
+    }
+    .itesgindtc{
+        padding: 12px 0;
+    }
+    .itesgindtc .vyear{
+        font-size: 25px;
+        line-height: 35px;
+    }
+    .itesgindtc .vtend .tm{
+        font-size: 16px;
+    }
+    .itesgindtc .vvgrip .xcol{
+        width: 70px;
+    }
+    .itesgindtc .vvgrip .ycol{
+        width: calc(100% - 120px);
+    }
+    .itesgindtd .vvgrip .lcol{
+        width: 90px;
+    }
+    .itesgindtd .vvgrip .rcol{
+        width: calc(100% - 90px);
+    }
+    .itesgindtd .decss{
+        padding: 15px 20px 20px 20px;
+    }
+    .itesgindtd .dyear{
+        font-size: 25px;
+        line-height: 30px;
+    }
+    .itesgindtd .dname, .itesgindtd .dname h3{
+        font-size: 18px;
+        line-height: 27px;
+    }
+    .tpesgindda{
+        padding: 20px 20px 35px;
+    }
+    .tpesgindda .ingrip .hcol{
+        width: 100%;
+    }
+    .tpesgindda .ingrip{
+        gap: 10px 0;
+    }
+    .tpesgindda .fmgroup label{
+        margin-bottom: 5px;
+    }
+    .tpesgindda .fmnotes{
+        margin-bottom: 15px;
+        font-size: 14px;
+    }
+    .tpesginddb{
+        padding: 15px 20px 20px;
+    }
+    .tpesginddb .dbtitle{
+        margin-bottom: 10px;
+    }
+    .tpesginddb .dbconts{
+        font-size: 14px;
+    }
+    .tpesgindtf .ligrip > div{
+        width: 50%;
+    }
+    .tpesgindnn .ligrip > div{
+        width: 100%;
+    }
+}
